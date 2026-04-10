@@ -7,8 +7,11 @@
 | 日期 | 版本 | 变更项 | 作者 | 关联 Issue |
 |-----|-----|-------|-----|-----------|
 | 2026-04-10 | - | 后端 API 实现完成 | Backend Developer | - |
-| 2026-04-10 | - | 创建测试策略文档 | QA Engineer | - |
-| 2026-04-10 | - | 创建测试用例文档（16个用例） | QA Engineer | - |
+| 2026-04-10 | - | 前端 UI 实现完成 | Frontend Developer | - |
+| 2026-04-10 | - | QA 测试策略与实施 | QA Engineer | - |
+| 2026-04-10 | - | 后端测试代码（10个测试方法） | QA Engineer | - |
+| 2026-04-10 | - | 前端测试代码（13个测试方法） | QA Engineer | - |
+| 2026-04-10 | - | 代码审查报告 | QA Engineer | - |
 
 ---
 
@@ -46,6 +49,25 @@
 - [完成] CardDeck 洗牌动画组件
 - [完成] 页面过渡动画
 - [完成] 生产构建
+
+---
+
+## 2026-04-10
+
+### QA Engineer
+- [完成] 测试策略文档 (`docs/testing-strategy.md`)
+- [完成] 测试用例文档（16个用例）
+- [完成] 后端概率分布测试 (`DivinationServiceProbabilityTest.java`)
+- [完成] 后端 API 集成测试 (`DivinationControllerIntegrationTest.java`)
+- [完成] 前端组件测试 (`CardDisplay.spec.ts`, `CardDeck.spec.ts`)
+- [完成] 前端 Store 测试 (`divination.spec.ts`)
+- [完成] Vitest 配置 (`vitest.config.ts`)
+- [完成] 代码审查清单 (`docs/code-review-checklist.md`)
+- [完成] 后端代码审查报告 (`docs/backend-code-review.md`)
+- [完成] 前端代码审查报告 (`docs/frontend-code-review.md`)
+- [完成] Bug 报告模板 (`.github/ISSUE_TEMPLATE/bug_report.md`)
+- [完成] 质量门禁脚本 (`scripts/quality-gate.sh`)
+- [完成] QA 总结报告 (`docs/qa-report.md`)
 
 ---
 
