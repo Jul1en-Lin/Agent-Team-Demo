@@ -5,9 +5,9 @@
 | 项目 | 数值 |
 |-----|------|
 | 测试用例总数 | 16 |
-| 后端单元测试 | 待执行（等待开发代码） |
-| 后端集成测试 | 待执行（等待开发代码） |
-| 前端单元测试 | 待执行（等待开发代码） |
+| 后端单元测试 | 已创建（需运行验证） |
+| 后端集成测试 | 已创建（需运行验证） |
+| 前端单元测试 | 待创建 |
 | 测试覆盖率 | 待验证 |
 
 ## 已完成工作
@@ -40,10 +40,12 @@
 ## 待执行测试
 
 ### 后端测试
-1. **概率分布测试** - 验证正逆位 50/50 分布
-2. **随机性验证** - 验证 78 张牌均匀分布
-3. **API 集成测试** - 验证所有端点行为
-4. **覆盖率验证** - 确保 ≥ 80%
+1. **概率分布测试** - ✅ 已创建 `DivinationServiceProbabilityTest`
+   - `shouldMaintainUprightReversedDistribution()` - 验证正逆位 50/50 分布
+   - `shouldDistributeCardsUniformly()` - 验证 78 张牌均匀分布
+2. **API 集成测试** - ✅ 已创建 `DivinationControllerIntegrationTest`
+   - 8 个测试方法覆盖所有 API 端点
+3. **覆盖率验证** - 待运行 Maven 测试
 
 ### 前端测试
 1. **组件测试** - CardDisplay 等组件渲染
@@ -71,21 +73,36 @@
 
 当前 QA 工作被以下事项阻塞：
 
-1. **后端代码未完成** - 需要 `DivinationService`, `CardController` 等核心类
-2. **前端代码未完成** - 需要 Vue 组件和 Store 实现
+1. **Maven 环境** - 需要 Maven 或 Maven Wrapper 来运行测试
+2. **前端代码未完成** - 需要 Vue 组件和 Store 实现来完成前端测试
 
 ## 下一步行动
 
-1. 等待 Backend Developer 完成核心代码
-2. 等待 Frontend Developer 完成 UI 组件
-3. 执行概率分布测试
-4. 执行 API 集成测试
-5. 执行代码审查
-6. 生成最终 QA 报告
+1. ✅ 后端核心代码已完成
+2. 配置 Maven 环境并运行后端测试
+3. 验证测试覆盖率 ≥ 80%
+4. 等待 Frontend Developer 完成 UI 组件
+5. 执行前端组件测试
+6. 执行代码审查
+7. 生成最终 QA 报告
+
+## 测试文件清单
+
+### 后端测试
+| 文件 | 类型 | 测试方法数 | 覆盖场景 |
+|-----|------|-----------|---------|
+| `DivinationServiceProbabilityTest.java` | 单元测试 | 2 | 正逆位概率、随机分布 |
+| `DivinationControllerIntegrationTest.java` | 集成测试 | 8 | API 端点全覆盖 |
+
+### 前端测试
+待创建：
+- `CardDisplay.spec.ts` - 组件渲染测试
+- `DisclaimerView.spec.ts` - 视图流程测试
+- `divination.store.spec.ts` - 状态管理测试
 
 ## 结论
 
-测试基础设施已准备就绪。等待开发代码完成后即可执行完整测试套件。
+测试基础设施已准备就绪。后端测试代码已创建完成，需要配置 Maven 环境来运行测试。前端测试等待 UI 组件完成后创建。
 
 ---
 报告生成时间: 2026-04-10
