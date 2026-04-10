@@ -39,6 +39,1526 @@
       },
       "element": "air",
       "planet": "mercury"
+    },
+    {
+      "id": "high-priestess",
+      "name": {"zh": "女祭司", "en": "The High Priestess"},
+      "arcana": "major",
+      "number": 2,
+      "image": "high-priestess.jpg",
+      "keywords": {"zh": ["直觉", "神秘", "内在智慧"], "en": ["intuition", "mystery", "inner wisdom"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "相信你的直觉，答案就在你心中。保持静默，倾听内在的声音。", "love": "感情需要耐心等待，不要急于表达，观察对方的真实想法。", "career": "依靠直觉做出正确决策，某些信息尚未公开。", "health": "关注内在平衡，冥想和休息有助于恢复。"},
+          "en": {"general": "Trust your intuition. The answer lies within. Stay silent and listen to your inner voice.", "love": "Patience needed in relationships. Don't rush to express yourself. Observe their true thoughts.", "career": "Rely on intuition for correct decisions. Some information not yet public.", "health": "Focus on inner balance. Meditation and rest aid recovery."}
+        },
+        "reversed": {
+          "zh": {"general": "忽视直觉，被表面现象迷惑。需要重新连接内在智慧。", "love": "隐藏的秘密可能被揭露，坦诚沟通很重要。", "career": "信息不完整导致决策失误，需要更多调查。", "health": "情绪压抑导致身体不适，需要释放压力。"},
+          "en": {"general": "Ignoring intuition, deceived by appearances. Need to reconnect with inner wisdom.", "love": "Hidden secrets may be revealed. Honest communication is crucial.", "career": "Incomplete information leads to wrong decisions. More investigation needed.", "health": "Emotional suppression causes physical discomfort. Release stress."}
+        }
+      },
+      "element": "water",
+      "planet": "moon"
+    },
+    {
+      "id": "empress",
+      "name": {"zh": "皇后", "en": "The Empress"},
+      "arcana": "major",
+      "number": 3,
+      "image": "empress.jpg",
+      "keywords": {"zh": ["丰饶", "母性", "创造力"], "en": ["abundance", "nurturing", "creativity"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "丰收和繁荣的时期。享受生活中的美好，滋养自己和他人。", "love": "感情和谐美满，关系进入稳定发展阶段。", "career": "创意项目蓬勃发展，工作环境温馨 supportive。", "health": "身体状态良好，适合怀孕或滋养身体。"},
+          "en": {"general": "A time of harvest and prosperity. Enjoy life's beauty. Nurture yourself and others.", "love": "Harmonious and fulfilling relationships entering a stable phase.", "career": "Creative projects flourish. Warm and supportive work environment.", "health": "Good physical condition. Suitable for pregnancy or nourishing the body."}
+        },
+        "reversed": {
+          "zh": {"general": "过度依赖或控制，缺乏安全感。需要学会独立。", "love": "感情中过于黏腻或占有欲强，给对方压力。", "career": "创意受阻，工作环境缺乏支持。", "health": "妇科或生殖系统需要关注，避免过度劳累。"},
+          "en": {"general": "Over-dependence or control, lack of security. Need to learn independence.", "love": "Being too clingy or possessive in relationships, putting pressure on partner.", "career": "Creativity blocked. Work environment lacks support.", "health": "Gynecological or reproductive system needs attention. Avoid overwork."}
+        }
+      },
+      "element": "earth",
+      "planet": "venus"
+    },
+    {
+      "id": "emperor",
+      "name": {"zh": "皇帝", "en": "The Emperor"},
+      "arcana": "major",
+      "number": 4,
+      "image": "emperor.jpg",
+      "keywords": {"zh": ["权威", "结构", "稳定"], "en": ["authority", "structure", "stability"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "建立秩序和规则，展现领导能力。脚踏实地追求目标。", "love": "关系稳定但可能缺乏浪漫，需要平衡理性和感性。", "career": "领导地位稳固，是建立长期规划的好时机。", "health": "注重身体锻炼和规律作息，保持强健体魄。"},
+          "en": {"general": "Establish order and rules. Demonstrate leadership. Pursue goals steadily.", "love": "Stable relationship but may lack romance. Balance rationality and emotion.", "career": "Leadership position secure. Good time for long-term planning.", "health": "Focus on exercise and regular routine. Maintain strong physique."}
+        },
+        "reversed": {
+          "zh": {"general": "过于专制或控制欲强，缺乏灵活性。需要放权。", "love": "感情中权力斗争，一方过于强势。", "career": "官僚主义阻碍发展，规则过于僵化。", "health": "工作压力导致身心疲惫，需要放松。"},
+          "en": {"general": "Too authoritarian or controlling, lacking flexibility. Need to delegate.", "love": "Power struggles in relationship. One party too dominant.", "career": "Bureaucracy hinders development. Rules too rigid.", "health": "Work pressure causes exhaustion. Need to relax."}
+        }
+      },
+      "element": "fire",
+      "planet": "mars"
+    },
+    {
+      "id": "hierophant",
+      "name": {"zh": "教皇", "en": "The Hierophant"},
+      "arcana": "major",
+      "number": 5,
+      "image": "hierophant.jpg",
+      "keywords": {"zh": ["传统", "信仰", "教育"], "en": ["tradition", "faith", "education"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "遵循传统和既定规则，向智者学习。精神导师出现。", "love": "传统价值观影响感情，可能涉及婚姻或家庭认可。", "career": "遵循既定流程，向资深同事学习经验。", "health": "传统疗法有效，遵循医嘱很重要。"},
+          "en": {"general": "Follow tradition and established rules. Learn from the wise. Spiritual mentor appears.", "love": "Traditional values influence relationship. May involve marriage or family approval.", "career": "Follow established processes. Learn from senior colleagues.", "health": "Traditional therapies effective. Following medical advice is important."}
+        },
+        "reversed": {
+          "zh": {"general": "质疑传统，打破常规。寻找属于自己的道路。", "love": "非传统关系模式，挑战社会规范。", "career": "不拘泥于传统方法，创新思维带来突破。", "health": "非传统疗法可能有帮助，但要谨慎选择。"},
+          "en": {"general": "Questioning tradition, breaking conventions. Find your own path.", "love": "Non-traditional relationship patterns, challenging social norms.", "career": "Not bound by traditional methods. Innovative thinking brings breakthroughs.", "health": "Alternative therapies may help, but choose carefully."}
+        }
+      },
+      "element": "earth",
+      "planet": "taurus"
+    },
+    {
+      "id": "lovers",
+      "name": {"zh": "恋人", "en": "The Lovers"},
+      "arcana": "major",
+      "number": 6,
+      "image": "lovers.jpg",
+      "keywords": {"zh": ["爱情", "选择", "和谐"], "en": ["love", "choice", "harmony"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "重要选择摆在面前，跟随内心做出决定。爱情和关系的象征。", "love": "深刻的爱情连接，关系进入更深层的承诺。", "career": "合作伙伴关系良好，价值观一致带来成功。", "health": "身心和谐，良好的社交关系促进健康。"},
+          "en": {"general": "Important choices ahead. Follow your heart to decide. Symbol of love and relationships.", "love": "Deep love connection. Relationship enters deeper commitment.", "career": "Good partnership. Aligned values bring success.", "health": "Mind-body harmony. Good social relationships promote health."}
+        },
+        "reversed": {
+          "zh": {"general": "价值观冲突，难以做出选择。关系出现裂痕。", "love": "感情不和，沟通不畅或信任危机。", "career": "合作伙伴意见不合，价值观差异影响工作。", "health": "内心矛盾影响身心健康，需要自我和解。"},
+          "en": {"general": "Value conflicts, difficulty making choices. Relationship cracks appear.", "love": "Relationship discord, poor communication or trust crisis.", "career": "Partners disagree. Value differences affect work.", "health": "Inner conflict affects well-being. Need self-reconciliation."}
+        }
+      },
+      "element": "air",
+      "planet": "mercury"
+    },
+    {
+      "id": "chariot",
+      "name": {"zh": "战车", "en": "The Chariot"},
+      "arcana": "major",
+      "number": 7,
+      "image": "chariot.jpg",
+      "keywords": {"zh": ["意志力", "胜利", "控制"], "en": ["willpower", "victory", "control"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "强大的意志力帮助你克服困难，取得胜利。保持专注前进。", "love": "主动追求所爱，用决心赢得对方的心。", "career": "事业上的突破和成功，竞争对手被你击败。", "health": "通过意志力战胜疾病，康复在望。"},
+          "en": {"general": "Strong willpower helps overcome difficulties and achieve victory. Stay focused.", "love": "Actively pursue love. Win their heart with determination.", "career": "Career breakthrough and success. Competitors defeated.", "health": "Overcome illness through willpower. Recovery in sight."}
+        },
+        "reversed": {
+          "zh": {"general": "缺乏方向感，意志力分散。需要重新聚焦目标。", "love": "感情中过于强势或控制，引起对方反感。", "career": "项目失控，方向不明导致失败。", "health": "过度消耗精力，身体发出警告信号。"},
+          "en": {"general": "Lack of direction, scattered willpower. Need to refocus on goals.", "love": "Too aggressive or controlling in relationship, causing resentment.", "career": "Project out of control. Unclear direction leads to failure.", "health": "Excessive energy consumption. Body sends warning signals."}
+        }
+      },
+      "element": "water",
+      "planet": "cancer"
+    },
+    {
+      "id": "strength",
+      "name": {"zh": "力量", "en": "Strength"},
+      "arcana": "major",
+      "number": 8,
+      "image": "strength.jpg",
+      "keywords": {"zh": ["勇气", "耐心", "内在力量"], "en": ["courage", "patience", "inner strength"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "以柔克刚，用耐心和 compassion 化解困难。内在的力量比外在的更强大。", "love": "用温柔和理解维系关系，包容对方的缺点。", "career": "以耐心和毅力处理工作中的挑战，赢得尊重。", "health": "身心平衡，通过温和的方式改善健康。"},
+          "en": {"general": "Overcome hardness with softness. Patience and compassion dissolve difficulties. Inner strength more powerful than outer.", "love": "Maintain relationship with gentleness and understanding. Accept their flaws.", "career": "Handle work challenges with patience and perseverance. Earn respect.", "health": "Mind-body balance. Improve health through gentle methods."}
+        },
+        "reversed": {
+          "zh": {"general": "缺乏自信或耐心，用蛮力解决问题适得其反。", "love": "感情中失去耐心，沟通方式过于强硬。", "career": "面对困难感到无力，自我怀疑影响表现。", "health": "情绪失控影响身体，需要找到释放压力的健康方式。"},
+          "en": {"general": "Lack of confidence or patience. Using brute force backfires.", "love": "Losing patience in relationship. Communication too harsh.", "career": "Feeling powerless facing difficulties. Self-doubt affects performance.", "health": "Emotional outbursts affect body. Find healthy ways to release stress."}
+        }
+      },
+      "element": "fire",
+      "planet": "leo"
+    },
+    {
+      "id": "hermit",
+      "name": {"zh": "隐者", "en": "The Hermit"},
+      "arcana": "major",
+      "number": 9,
+      "image": "hermit.jpg",
+      "keywords": {"zh": ["独处", "反省", "指引"], "en": ["solitude", "reflection", "guidance"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "需要独处和内省的时间，远离喧嚣寻找答案。智慧来自内在。", "love": "暂时独处有助于看清感情真相，不宜急于投入新关系。", "career": "独立工作或研究带来突破，远离办公室政治。", "health": "休息和静养很重要，给自己充电的时间。"},
+          "en": {"general": "Need time for solitude and introspection. Away from noise to find answers. Wisdom comes from within.", "love": "Temporary solitude helps see relationship truth. Don't rush into new relationships.", "career": "Independent work or research brings breakthroughs. Away from office politics.", "health": "Rest and recuperation important. Time to recharge."}
+        },
+        "reversed": {
+          "zh": {"general": "过度孤立，拒绝他人帮助。可能陷入抑郁。", "love": "因害怕受伤而逃避亲密关系，孤独感加重。", "career": "与同事疏远，团队合作受阻。", "health": "孤立导致心理健康问题，需要寻求支持。"},
+          "en": {"general": "Excessive isolation, refusing help from others. May fall into depression.", "love": "Avoiding intimacy due to fear of hurt. Loneliness intensifies.", "career": "Alienated from colleagues. Teamwork hindered.", "health": "Isolation leads to mental health issues. Need to seek support."}
+        }
+      },
+      "element": "earth",
+      "planet": "virgo"
+    },
+    {
+      "id": "wheel-of-fortune",
+      "name": {"zh": "命运之轮", "en": "Wheel of Fortune"},
+      "arcana": "major",
+      "number": 10,
+      "image": "wheel-of-fortune.jpg",
+      "keywords": {"zh": ["命运", "转变", "循环"], "en": ["destiny", "change", "cycles"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "命运之轮转动，好运即将来临。顺应变化，抓住机遇。", "love": "感情出现转机，命运安排你们相遇。", "career": "事业转折点，新的机会出现。", "health": "健康状况好转，康复的契机出现。"},
+          "en": {"general": "Wheel of fortune turns. Good luck coming. Go with the changes, seize opportunities.", "love": "Relationship turning point. Destiny brings you together.", "career": "Career turning point. New opportunities arise.", "health": "Health improving. Recovery opportunity appears."}
+        },
+        "reversed": {
+          "zh": {"general": "运势低迷，计划受阻。接受低谷，为反弹做准备。", "love": "感情遭遇挫折，可能是暂时的分离或误会。", "career": "事业进入低谷期，需要耐心等待时机。", "health": "健康波动，注意预防旧疾复发。"},
+          "en": {"general": "Low fortune, plans blocked. Accept the low point, prepare for rebound.", "love": "Relationship setbacks, possibly temporary separation or misunderstanding.", "career": "Career in downturn. Need patience to wait for timing.", "health": "Health fluctuations. Watch for relapse of old conditions."}
+        }
+      },
+      "element": "fire",
+      "planet": "jupiter"
+    },
+    {
+      "id": "justice",
+      "name": {"zh": "正义", "en": "Justice"},
+      "arcana": "major",
+      "number": 11,
+      "image": "justice.jpg",
+      "keywords": {"zh": ["公正", "真理", "因果"], "en": ["justice", "truth", "cause and effect"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "公正的结果即将到来。诚实面对自己和他人，因果报应。", "love": "关系中的公平和诚实很重要，付出与回报平衡。", "career": "法律或合同事宜有利，公正的评价即将到来。", "health": "身体需要平衡，调整生活方式达到健康状态。"},
+          "en": {"general": "Just outcome coming. Be honest with yourself and others. Cause and effect.", "love": "Fairness and honesty important in relationship. Balance of giving and receiving.", "career": "Legal or contract matters favorable. Fair evaluation coming.", "health": "Body needs balance. Adjust lifestyle for health."}
+        },
+        "reversed": {
+          "zh": {"general": "不公正待遇，被误解或冤枉。需要为自己辩护。", "love": "感情中不公平，一方付出过多而另一方索取。", "career": "遭遇不公正评价或职场偏见，可能需要法律援助。", "health": "身体失衡，某些健康问题被忽视。"},
+          "en": {"general": "Unfair treatment, misunderstood or wronged. Need to defend yourself.", "love": "Unfairness in relationship. One gives too much while other takes.", "career": "Facing unfair evaluation or workplace bias. May need legal help.", "health": "Body imbalance. Some health issues neglected."}
+        }
+      },
+      "element": "air",
+      "planet": "libra"
+    },
+    {
+      "id": "hanged-man",
+      "name": {"zh": "倒吊人", "en": "The Hanged Man"},
+      "arcana": "major",
+      "number": 12,
+      "image": "hanged-man.jpg",
+      "keywords": {"zh": ["牺牲", "等待", "新视角"], "en": ["sacrifice", "waiting", "new perspective"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "暂停行动，从不同角度看待问题。必要的牺牲带来成长。", "love": "感情需要暂停和反思，放下执着看清真相。", "career": "事业暂时停滞，利用这段时间重新规划。", "health": "放慢节奏，休息是为了更好的前进。"},
+          "en": {"general": "Pause action. See problems from different angles. Necessary sacrifice brings growth.", "love": "Relationship needs pause and reflection. Let go of attachment to see truth.", "career": "Career temporarily stalled. Use this time to replan.", "health": "Slow down. Rest is for better progress."}
+        },
+        "reversed": {
+          "zh": {"general": "无谓的牺牲，固执己见。需要做出改变而非等待。", "love": "为了感情过度牺牲自我，关系失去平衡。", "career": "停滞过久错失机会，需要果断行动。", "health": "拖延治疗或忽视健康警告，需要及时就医。"},
+          "en": {"general": "Pointless sacrifice, stubbornness. Need to change rather than wait.", "love": "Sacrificing too much self for relationship. Balance lost.", "career": "Stagnation too long misses opportunities. Need decisive action.", "health": "Delaying treatment or ignoring health warnings. Seek medical help timely."}
+        }
+      },
+      "element": "water",
+      "planet": "neptune"
+    },
+    {
+      "id": "death",
+      "name": {"zh": "死神", "en": "Death"},
+      "arcana": "major",
+      "number": 13,
+      "image": "death.jpg",
+      "keywords": {"zh": ["结束", "转变", "新生"], "en": ["endings", "transformation", "rebirth"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "旧阶段的结束，新开始的孕育。放下过去，迎接转变。", "love": "旧感情模式结束，新的关系方式即将开始。", "career": "工作转型或项目结束，为新的机会腾出空间。", "health": "不良生活习惯的终结，健康状况将改善。"},
+          "en": {"general": "End of old phase, birth of new beginning. Let go of past, embrace transformation.", "love": "Old relationship patterns end. New ways of relating begin.", "career": "Career transition or project ends. Making space for new opportunities.", "health": "End of unhealthy habits. Health will improve."}
+        },
+        "reversed": {
+          "zh": {"general": "抗拒改变，抓住过去不放。转变被延迟但不可避免。", "love": "无法放下旧情，阻碍新感情的发展。", "career": "害怕改变而错失转型机会，需要勇气面对。", "health": "忽视健康问题的严重性，需要正视并改变。"},
+          "en": {"general": "Resisting change, holding onto past. Transformation delayed but inevitable.", "love": "Unable to let go of past love, hindering new relationship development.", "career": "Fear of change misses transformation opportunities. Need courage to face.", "health": "Ignoring severity of health issues. Need to face and change."}
+        }
+      },
+      "element": "water",
+      "planet": "scorpio"
+    },
+    {
+      "id": "temperance",
+      "name": {"zh": "节制", "en": "Temperance"},
+      "arcana": "major",
+      "number": 14,
+      "image": "temperance.jpg",
+      "keywords": {"zh": ["平衡", "调和", "耐心"], "en": ["balance", "moderation", "patience"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "寻找生活中的平衡，避免极端。耐心调和不同方面。", "love": "感情中的平衡与和谐，双方互相理解和包容。", "career": "工作与生活的平衡，多元化发展带来稳定。", "health": "适度运动和饮食，保持身心平衡最重要。"},
+          "en": {"general": "Find balance in life, avoid extremes. Patiently harmonize different aspects.", "love": "Balance and harmony in relationship. Mutual understanding and acceptance.", "career": "Work-life balance. Diversified development brings stability.", "health": "Moderate exercise and diet. Mind-body balance most important."}
+        },
+        "reversed": {
+          "zh": {"general": "失衡，走向极端。需要重新找回生活的平衡点。", "love": "感情中失去平衡，一方过于依赖或控制。", "career": "工作与生活严重失衡，可能导致 burnout。", "health": "生活不规律，过度或不足都影响健康。"},
+          "en": {"general": "Imbalance, going to extremes. Need to find life's balance point again.", "love": "Imbalance in relationship. One too dependent or controlling.", "career": "Severe work-life imbalance, may lead to burnout.", "health": "Irregular lifestyle. Both excess and deficiency affect health."}
+        }
+      },
+      "element": "fire",
+      "planet": "sagittarius"
+    },
+    {
+      "id": "devil",
+      "name": {"zh": "恶魔", "en": "The Devil"},
+      "arcana": "major",
+      "number": 15,
+      "image": "devil.jpg",
+      "keywords": {"zh": ["束缚", "欲望", "物质"], "en": ["bondage", "desire", "materialism"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "被物质或欲望束缚，意识到枷锁其实是自己加上的。", "love": "基于欲望或依赖的关系，需要审视真实动机。", "career": "为了金钱或地位而工作，失去工作的意义。", "health": "不良习惯影响健康，意识到问题是改变的第一步。"},
+          "en": {"general": "Bound by material things or desires. Realize the chains are self-imposed.", "love": "Relationship based on desire or dependency. Examine true motives.", "career": "Working for money or status, losing meaning in work.", "health": "Bad habits affect health. Awareness is first step to change."}
+        },
+        "reversed": {
+          "zh": {"general": "摆脱束缚，重获自由。打破自我设限的枷锁。", "love": "结束有毒的关系，从依赖中解脱出来。", "career": "摆脱物质诱惑，追求更有意义的工作。", "health": "开始戒除不良习惯，健康改善在望。"},
+          "en": {"general": "Breaking free from bondage, regaining freedom. Breaking self-imposed chains.", "love": "Ending toxic relationship, freeing from dependency.", "career": "Breaking away from material temptation, pursuing more meaningful work.", "health": "Starting to quit bad habits. Health improvement in sight."}
+        }
+      },
+      "element": "earth",
+      "planet": "capricorn"
+    },
+    {
+      "id": "tower",
+      "name": {"zh": "塔", "en": "The Tower"},
+      "arcana": "major",
+      "number": 16,
+      "image": "tower.jpg",
+      "keywords": {"zh": ["突变", "觉醒", "崩塌"], "en": ["sudden change", "awakening", "destruction"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "突如其来的剧变，旧有结构崩塌。虽然痛苦但带来觉醒。", "love": "感情遭遇突发危机，但这是看清真相的机会。", "career": "突如其来的变动，如裁员或项目失败，需要重建。", "health": "突发健康问题，需要彻底改变生活方式。"},
+          "en": {"general": "Sudden upheaval, old structures collapse. Painful but brings awakening.", "love": "Sudden crisis in relationship, but chance to see truth.", "career": "Sudden changes like layoffs or project failures. Need to rebuild.", "health": "Sudden health issues. Need complete lifestyle change."}
+        },
+        "reversed": {
+          "zh": {"general": "避免必要的改变，问题被掩盖。延迟的危机终将到来。", "love": "逃避关系中的问题，勉强维持表面的和平。", "career": "忽视警告信号，小问题积累成大危机。", "health": "忽视身体警告，小病拖成大病。"},
+          "en": {"general": "Avoiding necessary changes, problems covered up. Delayed crisis will come.", "love": "Avoiding relationship problems, barely maintaining surface peace.", "career": "Ignoring warning signs, small problems accumulate into big crisis.", "health": "Ignoring body warnings, minor illness becomes serious."}
+        }
+      },
+      "element": "fire",
+      "planet": "mars"
+    },
+    {
+      "id": "star",
+      "name": {"zh": "星星", "en": "The Star"},
+      "arcana": "major",
+      "number": 17,
+      "image": "star.jpg",
+      "keywords": {"zh": ["希望", "灵感", "宁静"], "en": ["hope", "inspiration", "serenity"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "风暴后的平静，希望之光照亮前路。保持信心和乐观。", "love": "感情充满希望，疗愈过去创伤，敞开心扉。", "career": "灵感涌现，事业迎来转机和新机遇。", "health": "身心疗愈，健康状况稳步改善。"},
+          "en": {"general": "Calm after storm, light of hope illuminates path ahead. Keep faith and optimism.", "love": "Relationship full of hope. Healing past wounds, opening heart.", "career": "Inspiration flows, career turning point and new opportunities.", "health": "Mind-body healing, health steadily improving."}
+        },
+        "reversed": {
+          "zh": {"general": "失去希望，感到绝望。需要重新找回内心的光芒。", "love": "对感情失去信心，过去的创伤阻碍新的开始。", "career": "缺乏灵感，对工作失去热情和方向。", "health": "情绪抑郁影响康复，需要心理支持。"},
+          "en": {"general": "Losing hope, feeling despair. Need to find inner light again.", "love": "Lost confidence in relationship. Past wounds hinder new beginnings.", "career": "Lack of inspiration, lost passion and direction for work.", "health": "Depression affects recovery. Need psychological support."}
+        }
+      },
+      "element": "air",
+      "planet": "aquarius"
+    },
+    {
+      "id": "moon",
+      "name": {"zh": "月亮", "en": "The Moon"},
+      "arcana": "major",
+      "number": 18,
+      "image": "moon.jpg",
+      "keywords": {"zh": ["幻觉", "恐惧", "潜意识"], "en": ["illusion", "fear", "subconscious"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "事情并非表面所见，直觉比理性更可靠。面对内心的恐惧。", "love": "感情中存在误解或不明确，需要澄清真相。", "career": "信息不清晰，谨慎决策，相信直觉。", "health": "情绪波动较大，关注心理健康和睡眠质量。"},
+          "en": {"general": "Things not as they appear. Intuition more reliable than reason. Face inner fears.", "love": "Misunderstandings or ambiguity in relationship. Need to clarify truth.", "career": "Information unclear. Decision making needs caution. Trust intuition.", "health": "Emotional fluctuations. Pay attention to mental health and sleep quality."}
+        },
+        "reversed": {
+          "zh": {"general": "恐惧消散，真相大白。从幻觉中醒来，面对现实。", "love": "误会消除，感情真相浮出水面。", "career": "隐藏的真相被揭露，局势变得明朗。", "health": "从焦虑和恐惧中解脱，心理状况好转。"},
+          "en": {"general": "Fear dissipates, truth revealed. Awake from illusion, face reality.", "love": "Misunderstandings cleared, relationship truth surfaces.", "career": "Hidden truth revealed, situation becomes clear.", "health": "Released from anxiety and fear. Mental condition improves."}
+        }
+      },
+      "element": "water",
+      "planet": "pisces"
+    },
+    {
+      "id": "sun",
+      "name": {"zh": "太阳", "en": "The Sun"},
+      "arcana": "major",
+      "number": 19,
+      "image": "sun.jpg",
+      "keywords": {"zh": ["成功", "喜悦", "活力"], "en": ["success", "joy", "vitality"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "成功、幸福和活力的象征。一切顺利，享受美好时光。", "love": "感情光明灿烂，关系进入最美好的阶段。", "career": "事业达到巅峰，成就得到广泛认可。", "health": "身体健康，精力充沛，充满活力。"},
+          "en": {"general": "Symbol of success, happiness and vitality. Everything goes well. Enjoy good times.", "love": "Relationship bright and brilliant. Entering the best phase.", "career": "Career at peak. Achievements widely recognized.", "health": "Healthy body, abundant energy, full of vitality."}
+        },
+        "reversed": {
+          "zh": {"general": "暂时的挫折，成功被延迟。保持乐观，乌云终将散去。", "love": "感情上小的不愉快，但基本面依然良好。", "career": "成功被延迟，需要更多努力和时间。", "health": "精力稍有下降，注意休息不要过度消耗。"},
+          "en": {"general": "Temporary setback, success delayed. Stay optimistic. Dark clouds will pass.", "love": "Minor unpleasantness in relationship, but fundamentals still good.", "career": "Success delayed, need more effort and time.", "health": "Energy slightly down. Rest well, don't overexert."}
+        }
+      },
+      "element": "fire",
+      "planet": "sun"
+    },
+    {
+      "id": "judgement",
+      "name": {"zh": "审判", "en": "Judgement"},
+      "arcana": "major",
+      "number": 20,
+      "image": "judgement.jpg",
+      "keywords": {"zh": ["重生", "觉醒", "评判"], "en": ["rebirth", "awakening", "judgement"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "内心的召唤，自我审视和重生。放下过去，迎接新生活。", "love": "感情迎来新的开始，过去的误会得到化解。", "career": "事业重生，找到真正的人生使命。", "health": "康复或健康 breakthrough，重获新生。"},
+          "en": {"general": "Inner calling, self-examination and rebirth. Let go of past, embrace new life.", "love": "Relationship fresh start. Past misunderstandings resolved.", "career": "Career rebirth, finding true life purpose.", "health": "Recovery or health breakthrough, rebirth."}
+        },
+        "reversed": {
+          "zh": {"general": "自我怀疑，无法原谅过去的错误。需要学会自我接纳。", "love": "无法放下过去的伤害，影响当前感情。", "career": "错过重要的机会，未能听从内心的召唤。", "health": "忽视身体信号，康复进程受阻。"},
+          "en": {"general": "Self-doubt, unable to forgive past mistakes. Need to learn self-acceptance.", "love": "Unable to let go of past hurt, affecting current relationship.", "career": "Missed important opportunities, didn't listen to inner calling.", "health": "Ignoring body signals, recovery hindered."}
+        }
+      },
+      "element": "fire",
+      "planet": "pluto"
+    },
+    {
+      "id": "world",
+      "name": {"zh": "世界", "en": "The World"},
+      "arcana": "major",
+      "number": 21,
+      "image": "world.jpg",
+      "keywords": {"zh": ["完成", "圆满", "成就"], "en": ["completion", "fulfillment", "achievement"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "一个完整的循环结束，圆满和成就。享受成功的果实。", "love": "感情修成正果，关系达到圆满状态。", "career": "项目圆满完成，事业达到新的高度。", "health": "健康目标达成，身心状态达到最佳。"},
+          "en": {"general": "A complete cycle ends, fulfillment and achievement. Enjoy the fruits of success.", "love": "Relationship reaches fulfillment. Union achieved.", "career": "Project completed successfully. Career reaches new heights.", "health": "Health goals achieved. Mind and body at best state."}
+        },
+        "reversed": {
+          "zh": {"general": "功亏一篑，在最后关头出现问题。需要坚持到最后。", "love": "感情在最后阶段遇到阻碍，需要共同努力克服。", "career": "项目收尾出现问题，注意细节和质量。", "health": "在达到健康目标前松懈，需要坚持到底。"},
+          "en": {"general": "Falling short at the finish line, problems at final stage. Need to persevere to end.", "love": "Relationship obstacles at final stage. Need joint effort to overcome.", "career": "Project completion issues. Pay attention to details and quality.", "health": "Relaxing before reaching health goals. Need to persist to the end."}
+        }
+      },
+      "element": "earth",
+      "planet": "saturn"
+    },
+    {
+      "id": "wands-ace",
+      "name": {"zh": "权杖王牌", "en": "Ace of Wands"},
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 1,
+      "image": "wands-ace.jpg",
+      "keywords": {"zh": ["创意", "灵感", "新机会"], "en": ["creativity", "inspiration", "new opportunity"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "新的创意火花，灵感涌现。把握机会，勇敢行动。", "love": "感情充满激情，新的浪漫机会出现。", "career": "新项目或创意得到支持，事业有突破。", "health": "精力旺盛，开始新的健康计划。"},
+          "en": {"general": "New creative spark, inspiration flows. Seize opportunity, act bravely.", "love": "Passionate relationship. New romantic opportunities arise.", "career": "New project or creativity supported. Career breakthrough.", "health": "Energetic. Start new health plan."}
+        },
+        "reversed": {
+          "zh": {"general": "创意受阻，缺乏动力。需要找到新的灵感来源。", "love": "激情消退，感情进入平淡期。", "career": "项目启动困难，资源或支持不足。", "health": "精力不足，需要调整作息恢复活力。"},
+          "en": {"general": "Creativity blocked, lack of motivation. Need new source of inspiration.", "love": "Passion fades. Relationship enters dull phase.", "career": "Project launch difficult. Insufficient resources or support.", "health": "Low energy. Need to adjust routine to restore vitality."}
+        }
+      },
+      "element": "fire"
+    },
+    {
+      "id": "wands-2",
+      "name": {"zh": "权杖二", "en": "Two of Wands"},
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 2,
+      "image": "wands-2.jpg",
+      "keywords": {"zh": ["规划", "决策", "探索"], "en": ["planning", "decisions", "exploration"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "放眼未来，制定长远计划。世界在你手中，等待你的探索。", "love": "感情面临选择，需要规划共同的未来。", "career": "事业发展需要大胆决策，向外拓展。", "health": "制定长期健康目标，为未来做准备。"},
+          "en": {"general": "Look to future, make long-term plans. World in your hands, waiting for exploration.", "love": "Relationship faces choices. Need to plan shared future.", "career": "Career development needs bold decisions. Expand outward.", "health": "Set long-term health goals. Prepare for the future."}
+        },
+        "reversed": {
+          "zh": {"general": "害怕离开舒适区，错失发展机会。", "love": "对未来的恐惧阻碍感情发展。", "career": "过于谨慎，错过扩张或转型的时机。", "health": "拖延健康计划，害怕改变生活方式。"},
+          "en": {"general": "Fear of leaving comfort zone, miss development opportunities.", "love": "Fear of future hinders relationship development.", "career": "Too cautious, miss timing for expansion or transformation.", "health": "Procrastinating health plan. Fear changing lifestyle."}
+        }
+      },
+      "element": "fire"
+    },
+    {
+      "id": "wands-3",
+      "name": {"zh": "权杖三", "en": "Three of Wands"},
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 3,
+      "image": "wands-3.jpg",
+      "keywords": {"zh": ["远见", "扩展", "合作"], "en": ["foresight", "expansion", "cooperation"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "计划开始见到成果，前景光明。继续扩展你的视野。", "love": "感情稳定发展，有共同的远景规划。", "career": "商业扩展或国际合作带来成功。", "health": "健康状况改善，坚持当前的健康方案。"},
+          "en": {"general": "Plans beginning to bear fruit. Bright prospects. Continue expanding your vision.", "love": "Relationship stable with shared long-term vision.", "career": "Business expansion or international cooperation brings success.", "health": "Health improving. Stick to current health plan."}
+        },
+        "reversed": {
+          "zh": {"general": "计划受阻，预期过于乐观。需要重新评估。", "love": "对感情的期望过高，现实与理想有差距。", "career": "扩张计划遇到障碍，合作出现问题。", "health": "健康改善不如预期，需要调整方案。"},
+          "en": {"general": "Plans blocked. Too optimistic. Need reassessment.", "love": "Too high expectations for relationship. Gap between reality and ideal.", "career": "Expansion plans encounter obstacles. Cooperation issues.", "health": "Health improvement not as expected. Need to adjust plan."}
+        }
+      },
+      "element": "fire"
+    },
+    {
+      "id": "wands-4",
+      "name": {"zh": "权杖四", "en": "Four of Wands"},
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 4,
+      "image": "wands-4.jpg",
+      "keywords": {"zh": ["庆祝", "稳定", "社区"], "en": ["celebration", "stability", "community"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "值得庆祝的时刻，稳定的基础已经建立。享受社群的温暖。", "love": "感情稳定，可能进入婚姻或同居阶段。", "career": "项目成功完成，团队庆祝成果。", "health": "健康状况稳定，值得庆祝的进步。"},
+          "en": {"general": "Moment worth celebrating. Stable foundation established. Enjoy community warmth.", "love": "Relationship stable. May enter marriage or cohabitation.", "career": "Project completed successfully. Team celebrates achievements.", "health": "Health stable. Progress worth celebrating."}
+        },
+        "reversed": {
+          "zh": {"general": "基础不稳，庆祝为时过早。家庭或社区有矛盾。", "love": "感情基础不牢固，可能有家庭反对。", "career": "团队内部不和，影响项目进展。", "health": "健康状况不稳定，需要更多关注。"},
+          "en": {"general": "Unstable foundation. Celebrating too early. Family or community conflicts.", "love": "Relationship foundation not solid. Possible family opposition.", "career": "Internal team discord affects project progress.", "health": "Health unstable. Need more attention."}
+        }
+      },
+      "element": "fire"
+    },
+    {
+      "id": "wands-5",
+      "name": {"zh": "权杖五", "en": "Five of Wands"},
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 5,
+      "image": "wands-5.jpg",
+      "keywords": {"zh": ["冲突", "竞争", "挑战"], "en": ["conflict", "competition", "challenge"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "面临竞争或冲突，需要积极应对挑战。健康的竞争促进成长。", "love": "感情中有争吵或意见不合，需要沟通。", "career": "职场竞争激烈，需要展现实力。", "health": "身体面临挑战，积极锻炼增强体质。"},
+          "en": {"general": "Facing competition or conflict. Need to actively meet challenges. Healthy competition promotes growth.", "love": "Arguments or disagreements in relationship. Need communication.", "career": "Intense workplace competition. Need to demonstrate strength.", "health": "Body facing challenges. Active exercise to build fitness."}
+        },
+        "reversed": {
+          "zh": {"general": "避免冲突，寻求和解。内耗严重，需要团结。", "love": "争吵平息，关系开始修复。", "career": "避免不必要的竞争，合作共赢更好。", "health": "避免过度运动或竞赛，注意身体信号。"},
+          "en": {"general": "Avoid conflict, seek reconciliation. Serious internal friction. Need unity.", "love": "Arguments subsiding. Relationship beginning to repair.", "career": "Avoid unnecessary competition. Win-win cooperation better.", "health": "Avoid excessive exercise or competition. Listen to body signals."}
+        }
+      },
+      "element": "fire"
+    },
+    {
+      "id": "wands-6",
+      "name": {"zh": "权杖六", "en": "Six of Wands"},
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 6,
+      "image": "wands-6.jpg",
+      "keywords": {"zh": ["胜利", "认可", "成就"], "en": ["victory", "recognition", "achievement"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "获得成功和认可，努力得到回报。享受胜利的荣耀。", "love": "感情得到祝福，关系获得他人认可。", "career": "事业成功，获得晋升或奖励。", "health": "战胜疾病，健康状况大幅改善。"},
+          "en": {"general": "Achieve success and recognition. Efforts rewarded. Enjoy glory of victory.", "love": "Relationship blessed. Union recognized by others.", "career": "Career success. Promotion or rewards received.", "health": "Overcame illness. Health greatly improved."}
+        },
+        "reversed": {
+          "zh": {"general": "骄傲自满，胜利来之不易或延迟。", "love": "感情未得到外界支持，或有第三者干扰。", "career": "成功被延迟，努力未得到应有的认可。", "health": "康复过程缓慢，不要急于求成。"},
+          "en": {"general": "Arrogance and complacency. Victory hard-won or delayed.", "love": "Relationship not supported externally. Possible third-party interference.", "career": "Success delayed. Efforts not duly recognized.", "health": "Recovery slow. Don't rush."}
+        }
+      },
+      "element": "fire"
+    },
+    {
+      "id": "wands-7",
+      "name": {"zh": "权杖七", "en": "Seven of Wands"},
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 7,
+      "image": "wands-7.jpg",
+      "keywords": {"zh": ["防御", "坚持", "勇气"], "en": ["defense", "perseverance", "courage"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "捍卫自己的立场，勇敢面对挑战。坚持就是胜利。", "love": "为感情而战，抵抗外界压力。", "career": "面对竞争压力，需要坚守自己的位置。", "health": "坚持健康计划，抵抗诱惑和惰性。"},
+          "en": {"general": "Defend your position. Face challenges bravely. Persistence is victory.", "love": "Fight for relationship. Resist external pressure.", "career": "Facing competitive pressure. Need to hold your ground.", "health": "Stick to health plan. Resist temptations and laziness."}
+        },
+        "reversed": {
+          "zh": {"general": "难以招架，感到力不从心。需要寻求帮助或调整策略。", "love": "感情压力太大，难以维持，考虑是否值得坚持。", "career": "无法应对竞争，可能需要退让或改变方向。", "health": "放弃健康目标，需要重新建立信心。"},
+          "en": {"general": "Overwhelmed, feeling inadequate. Need help or strategy adjustment.", "love": "Relationship pressure too great. Consider if worth persisting.", "career": "Unable to compete. May need to retreat or change direction.", "health": "Giving up health goals. Need to rebuild confidence."}
+        }
+      },
+      "element": "fire"
+    },
+    {
+      "id": "wands-8",
+      "name": {"zh": "权杖八", "en": "Eight of Wands"},
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 8,
+      "image": "wands-8.jpg",
+      "keywords": {"zh": ["速度", "行动", "进展"], "en": ["speed", "action", "progress"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "事情快速进展，势头强劲。抓住机遇，迅速行动。", "love": "感情快速发展，进展超出预期。", "career": "项目推进迅速，效率极高。", "health": "恢复速度很快，身体状况迅速改善。"},
+          "en": {"general": "Things progressing rapidly. Strong momentum. Seize opportunity, act quickly.", "love": "Relationship develops fast. Progress exceeds expectations.", "career": "Project advancing rapidly. Extremely efficient.", "health": "Fast recovery. Physical condition rapidly improving."}
+        },
+        "reversed": {
+          "zh": {"general": "进展受阻，事情延迟。需要耐心等待时机。", "love": "感情发展停滞，沟通不畅。", "career": "项目拖延，计划无法如期执行。", "health": "康复延迟，恢复速度不如预期。"},
+          "en": {"general": "Progress blocked. Delays. Need patience to wait for timing.", "love": "Relationship stagnated. Poor communication.", "career": "Project delayed. Plans cannot execute on schedule.", "health": "Recovery delayed. Progress not as expected."}
+        }
+      },
+      "element": "fire"
+    },
+    {
+      "id": "wands-9",
+      "name": {"zh": "权杖九", "en": "Nine of Wands"},
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 9,
+      "image": "wands-9.jpg",
+      "keywords": {"zh": ["韧性", "准备", "警觉"], "en": ["resilience", "preparation", "vigilance"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "经历困难后依然坚持，做好最后防线。胜利就在前方。", "love": "感情经历考验，依然选择坚守。", "career": "工作虽累但不放弃，最后的冲刺阶段。", "health": "身体疲惫但仍在坚持，需要适当休息。"},
+          "en": {"general": "Persist despite difficulties. Hold the final line. Victory is ahead.", "love": "Relationship tested, still choose to hold on.", "career": "Tired but not giving up. Final sprint stage.", "health": "Body exhausted but persisting. Need proper rest."}
+        },
+        "reversed": {
+          "zh": {"general": "精疲力竭，想要放弃。需要重新评估是否值得继续。", "love": "感情疲惫，考虑结束这段关系。", "career": "工作 burnout，需要休息调整。", "health": "身体严重透支，必须停下来休息。"},
+          "en": {"general": "Exhausted, wanting to give up. Reassess if worth continuing.", "love": "Relationship exhaustion. Considering ending it.", "career": "Job burnout. Need rest and adjustment.", "health": "Body severely overdrawn. Must stop to rest."}
+        }
+      },
+      "element": "fire"
+    },
+    {
+      "id": "wands-10",
+      "name": {"zh": "权杖十", "en": "Ten of Wands"},
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 10,
+      "image": "wands-10.jpg",
+      "keywords": {"zh": ["负担", "责任", "压力"], "en": ["burden", "responsibility", "pressure"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "承担过多责任，感到压力沉重。需要学会分担。", "love": "感情中承担过多，关系失去平衡。", "career": "工作负担过重， responsibilities 太多。", "health": "压力影响健康，需要减压放松。"},
+          "en": {"general": "Taking on too much responsibility. Heavy pressure. Need to learn to delegate.", "love": "Taking too much in relationship. Balance lost.", "career": "Work overload. Too many responsibilities.", "health": "Stress affecting health. Need to decompress."}
+        },
+        "reversed": {
+          "zh": {"general": "放下负担，学会拒绝。找到更合理的分配方式。", "love": "不再一味付出，要求对方共同承担责任。", "career": "减轻工作负担， delegate 或重新分配任务。", "health": "开始释放压力，健康状况改善。"},
+          "en": {"general": "Put down burdens. Learn to say no. Find more reasonable distribution.", "love": "Stop giving unilaterally. Ask partner to share responsibility.", "career": "Reduce workload. Delegate or redistribute tasks.", "health": "Starting to release stress. Health improves."}
+        }
+      },
+      "element": "fire"
+    },
+    {
+      "id": "wands-page",
+      "name": {"zh": "权杖侍从", "en": "Page of Wands"},
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "page",
+      "image": "wands-page.jpg",
+      "keywords": {"zh": ["热情", "探索", "消息"], "en": ["enthusiasm", "exploration", "news"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "充满热情和好奇心，渴望探索新事物。好消息即将到来。", "love": "新的浪漫机会，充满激情和新鲜感。", "career": "新的工作机会或创意项目，充满热情。", "health": "活力充沛，适合尝试新的运动方式。"},
+          "en": {"general": "Full of enthusiasm and curiosity. Eager to explore new things. Good news coming.", "love": "New romantic opportunity. Full of passion and freshness.", "career": "New job opportunity or creative project. Full of enthusiasm.", "health": "Full of vitality. Suitable for trying new exercise methods."}
+        },
+        "reversed": {
+          "zh": {"general": "热情消退，失去方向。冲动行事带来负面结果。", "love": "新恋情不稳定，缺乏深度和承诺。", "career": "新项目缺乏规划，热情很快冷却。", "health": "一时兴起但无法坚持，需要持久力。"},
+          "en": {"general": "Enthusiasm fades, lost direction. Impulsive actions bring negative results.", "love": "New romance unstable. Lacks depth and commitment.", "career": "New project lacks planning. Enthusiasm quickly cools.", "health": "Short-lived interest without persistence. Need endurance."}
+        }
+      },
+      "element": "fire"
+    },
+    {
+      "id": "wands-knight",
+      "name": {"zh": "权杖骑士", "en": "Knight of Wands"},
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "knight",
+      "image": "wands-knight.jpg",
+      "keywords": {"zh": ["冒险", "冲动", "热情"], "en": ["adventure", "impulsiveness", "passion"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "充满冒险精神，勇敢追求目标。行动力极强。", "love": "热情追求爱情，充满魅力和冒险精神。", "career": "事业有突破，大胆的行动带来成功。", "health": "精力充沛，适合挑战高强度的运动。"},
+          "en": {"general": "Full of adventurous spirit. Bravely pursue goals. Extremely strong action.", "love": "Passionately pursuing love. Full of charm and adventure.", "career": "Career breakthrough. Bold action brings success.", "health": "Abundant energy. Suitable for challenging high-intensity exercise."}
+        },
+        "reversed": {
+          "zh": {"general": "过于冲动，缺乏计划。容易半途而废。", "love": "感情来得快去得也快，不够专一。", "career": "冲动决策导致损失，需要更多耐心。", "health": "过度运动导致受伤，需要适度。"},
+          "en": {"general": "Too impulsive, lack of planning. Easy to give up halfway.", "love": "Feelings come and go quickly. Not committed enough.", "career": "Impulsive decisions cause losses. Need more patience.", "health": "Overexertion leads to injury. Need moderation."}
+        }
+      },
+      "element": "fire"
+    },
+    {
+      "id": "wands-queen",
+      "name": {"zh": "权杖皇后", "en": "Queen of Wands"},
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "queen",
+      "image": "wands-queen.jpg",
+      "keywords": {"zh": ["自信", "魅力", "独立"], "en": ["confidence", "charisma", "independence"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "自信而有魅力，独立而热情。社交能力强。", "love": "在感情中保持独立，同时充满热情。", "career": "领导能力强，事业成功且有人缘。", "health": "身心状态良好，自信带来健康光彩。"},
+          "en": {"general": "Confident and charismatic. Independent and passionate. Strong social skills.", "love": "Maintain independence in relationship while being passionate.", "career": "Strong leadership. Career success with good connections.", "health": "Good physical and mental state. Confidence brings healthy glow."}
+        },
+        "reversed": {
+          "zh": {"general": "过于强势或自我中心，忽略他人感受。", "love": "感情中过于主导，给对方压力。", "career": "自信变成自负，影响团队合作。", "health": "过度自信忽视健康问题，需要关注。"},
+          "en": {"general": "Too dominant or self-centered. Ignoring others' feelings.", "love": "Too dominant in relationship. Putting pressure on partner.", "career": "Confidence becomes arrogance. Affects teamwork.", "health": "Overconfidence neglects health issues. Need attention."}
+        }
+      },
+      "element": "fire"
+    },
+    {
+      "id": "wands-king",
+      "name": {"zh": "权杖国王", "en": "King of Wands"},
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "king",
+      "image": "wands-king.jpg",
+      "keywords": {"zh": ["领导力", "远见", "创业"], "en": ["leadership", "vision", "entrepreneurship"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "天生的领导者，有远见和魅力。能够激励他人。", "love": "成熟稳重的伴侣，充满魅力和保护欲。", "career": "事业成功，领导地位稳固。创业精神强。", "health": "精力充沛，健康状态极佳。"},
+          "en": {"general": "Natural leader with vision and charisma. Able to inspire others.", "love": "Mature and stable partner. Full of charm and protectiveness.", "career": "Career success. Leadership position secure. Strong entrepreneurial spirit.", "health": "Abundant energy. Excellent health condition."}
+        },
+        "reversed": {
+          "zh": {"general": "专横霸道，听不进他人意见。冲动决策。", "love": "控制欲过强，忽略伴侣的感受和需求。", "career": "独断专行，团队士气低落。", "health": "工作狂倾向，忽视身体健康。"},
+          "en": {"general": "Domineering, won't listen to others. Impulsive decisions.", "love": "Too controlling. Ignoring partner's feelings and needs.", "career": "Autocratic. Team morale low.", "health": "Workaholic tendencies. Neglecting physical health."}
+        }
+      },
+      "element": "fire"
+    },
+    {
+      "id": "cups-ace",
+      "name": {"zh": "圣杯王牌", "en": "Ace of Cups"},
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 1,
+      "image": "cups-ace.jpg",
+      "keywords": {"zh": ["爱", "情感", "直觉"], "en": ["love", "emotion", "intuition"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "新的情感开始，心中充满爱与喜悦。接纳内心的感受。", "love": "新的恋情即将开始，或现有感情进入新阶段。", "career": "工作充满热情和满足感，找到使命感。", "health": "情绪健康良好，内心平静喜悦。"},
+          "en": {"general": "New emotional beginning. Heart full of love and joy. Accept inner feelings.", "love": "New romance beginning, or existing relationship enters new stage.", "career": "Work full of passion and satisfaction. Found sense of purpose.", "health": "Good emotional health. Inner peace and joy."}
+        },
+        "reversed": {
+          "zh": {"general": "情感阻塞，无法表达或接收爱。需要疗愈内心。", "love": "新恋情受阻，或感情中情感交流不畅。", "career": "工作缺乏热情，感到空虚和不满足。", "health": "情绪问题影响健康，需要关注心理健康。"},
+          "en": {"general": "Emotional blockage. Unable to express or receive love. Need inner healing.", "love": "New romance blocked. Emotional communication poor.", "career": "Work lacks passion. Feel empty and unsatisfied.", "health": "Emotional issues affect health. Need to focus on mental health."}
+        }
+      },
+      "element": "water"
+    },
+    {
+      "id": "cups-2",
+      "name": {"zh": "圣杯二", "en": "Two of Cups"},
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 2,
+      "image": "cups-2.jpg",
+      "keywords": {"zh": ["结合", "和谐", "伙伴关系"], "en": ["union", "harmony", "partnership"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "和谐的关系，相互理解和尊重。重要的伙伴关系。", "love": "深厚的感情连接，彼此相爱且理解。", "career": "良好的合作伙伴关系，互利共赢。", "health": "身心和谐，与自己的身体建立良好关系。"},
+          "en": {"general": "Harmonious relationship. Mutual understanding and respect. Important partnership.", "love": "Deep emotional connection. Mutual love and understanding.", "career": "Good partnership. Mutual benefit and win-win.", "health": "Mind-body harmony. Good relationship with your own body."}
+        },
+        "reversed": {
+          "zh": {"general": "关系失衡，沟通不畅或价值观冲突。", "love": "感情出现裂痕，争吵或误解增多。", "career": "合作关系破裂，利益冲突无法调和。", "health": "身心失调，需要重新找回平衡。"},
+          "en": {"general": "Relationship imbalance. Poor communication or value conflicts.", "love": "Relationship cracks appear. Arguments or misunderstandings increase.", "career": "Partnership breaks down. Interest conflicts irreconcilable.", "health": "Mind-body imbalance. Need to find balance again."}
+        }
+      },
+      "element": "water"
+    },
+    {
+      "id": "cups-3",
+      "name": {"zh": "圣杯三", "en": "Three of Cups"},
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 3,
+      "image": "cups-3.jpg",
+      "keywords": {"zh": ["庆祝", "友谊", "喜悦"], "en": ["celebration", "friendship", "joy"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "与朋友欢庆的时刻，享受友谊和社交的快乐。", "love": "感情得到朋友祝福，社交圈带来快乐。", "career": "团队合作愉快，庆祝共同成就。", "health": "良好的社交关系促进身心健康。"},
+          "en": {"general": "Time to celebrate with friends. Enjoy friendship and social joy.", "love": "Relationship blessed by friends. Social circle brings happiness.", "career": "Pleasant teamwork. Celebrating shared achievements.", "health": "Good social relationships promote physical and mental health."}
+        },
+        "reversed": {
+          "zh": {"general": "表面欢乐掩盖问题，或过度社交导致疲惫。", "love": "第三者的干扰，或朋友影响感情。", "career": "团队内部有小团体，影响整体合作。", "health": "过度放纵影响健康，需要节制。"},
+          "en": {"general": "Surface joy masks problems. Or excessive socializing causes fatigue.", "love": "Third-party interference. Or friends affect relationship.", "career": "Internal cliques in team. Affects overall cooperation.", "health": "Excessive indulgence affects health. Need moderation."}
+        }
+      },
+      "element": "water"
+    },
+    {
+      "id": "cups-4",
+      "name": {"zh": "圣杯四", "en": "Four of Cups"},
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 4,
+      "image": "cups-4.jpg",
+      "keywords": {"zh": ["倦怠", "不满", "沉思"], "en": ["apathy", "discontent", "contemplation"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "感到不满足，对现状感到厌倦。需要重新审视内心。", "love": "对感情现状不满，渴望更多但不知想要什么。", "career": "对工作失去热情，考虑是否该改变。", "health": "情绪低落，需要寻找新的动力。"},
+          "en": {"general": "Feeling dissatisfied. Bored with status quo. Need to re-examine inner self.", "love": "Dissatisfied with relationship status. Want more but don't know what.", "career": "Lost passion for work. Considering whether to change.", "health": "Low mood. Need to find new motivation."}
+        },
+        "reversed": {
+          "zh": {"general": "从倦怠中觉醒，重新发现生活的乐趣。", "love": "走出感情低谷，重新找到爱的感觉。", "career": "重新燃起工作热情，发现新的机会。", "health": "情绪好转，积极面对健康生活。"},
+          "en": {"general": "Awakening from apathy. Rediscovering joy of life.", "love": "Coming out of relationship low. Finding love again.", "career": "Rekindling work passion. Discovering new opportunities.", "health": "Mood improving. Facing healthy life positively."}
+        }
+      },
+      "element": "water"
+    },
+    {
+      "id": "cups-5",
+      "name": {"zh": "圣杯五", "en": "Five of Cups"},
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 5,
+      "image": "cups-5.jpg",
+      "keywords": {"zh": ["失落", "悲伤", "遗憾"], "en": ["loss", "grief", "regret"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "沉浸在失落中，为过去哀悼。但还有希望存在。", "love": "感情受挫或失恋，需要时间疗愈。", "career": "项目失败或失去机会，感到沮丧。", "health": "悲伤影响健康，需要倾诉和支持。"},
+          "en": {"general": "Immersed in loss. Mourning the past. But hope still exists.", "love": "Relationship setback or breakup. Need time to heal.", "career": "Project failure or lost opportunity. Feeling depressed.", "health": "Grief affects health. Need to talk and receive support."}
+        },
+        "reversed": {
+          "zh": {"general": "从悲伤中走出来，接受失去，看到新的希望。", "love": "失恋的伤痛开始愈合，准备迎接新感情。", "career": "从失败中恢复，重新找到方向。", "health": "情绪好转，身体也随之改善。"},
+          "en": {"general": "Coming out of grief. Accepting loss. Seeing new hope.", "love": "Heartbreak beginning to heal. Ready for new relationship.", "career": "Recovering from failure. Finding direction again.", "health": "Mood improving. Body follows suit."}
+        }
+      },
+      "element": "water"
+    },
+    {
+      "id": "cups-6",
+      "name": {"zh": "圣杯六", "en": "Six of Cups"},
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 6,
+      "image": "cups-6.jpg",
+      "keywords": {"zh": ["回忆", "童年", "怀旧"], "en": ["nostalgia", "childhood", "memories"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "美好的回忆，童年的纯真。过去的影响带来温暖。", "love": "旧情人重逢，或感情充满纯真和甜蜜。", "career": "过去的人脉或经验带来现在的机会。", "health": "童年的健康习惯或创伤影响当前状态。"},
+          "en": {"general": "Beautiful memories. Childhood innocence. Past influence brings warmth.", "love": "Reunion with old love. Or relationship full of innocence and sweetness.", "career": "Past connections or experience bring current opportunities.", "health": "Childhood health habits or trauma affect current state."}
+        },
+        "reversed": {
+          "zh": {"general": "沉溺过去，无法向前。需要放下过去的包袱。", "love": "过去的感情阴影影响现在，或过于理想化过去。", "career": "活在过去的光环中，不愿接受新的挑战。", "health": "童年的不良习惯或创伤需要疗愈。"},
+          "en": {"general": "Drowning in the past. Unable to move forward. Need to let go of past baggage.", "love": "Past relationship shadows affect present. Or overly idealizing the past.", "career": "Living in past glory. Unwilling to accept new challenges.", "health": "Childhood bad habits or trauma need healing."}
+        }
+      },
+      "element": "water"
+    },
+    {
+      "id": "cups-7",
+      "name": {"zh": "圣杯七", "en": "Seven of Cups"},
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 7,
+      "image": "cups-7.jpg",
+      "keywords": {"zh": ["幻想", "选择", "迷惑"], "en": ["fantasy", "choices", "confusion"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "多种选择摆在面前，需要分清幻想与现实。", "love": "感情中面临多个选择，或被幻想迷惑。", "career": "太多机会或方向，需要明确目标。", "health": "追求不切实际的健康方案，需要脚踏实地。"},
+          "en": {"general": "Multiple choices before you. Need to distinguish fantasy from reality.", "love": "Multiple choices in relationship. Or confused by fantasies.", "career": "Too many opportunities or directions. Need clear goals.", "health": "Pursuing unrealistic health solutions. Need to be practical."}
+        },
+        "reversed": {
+          "zh": {"general": "从幻想中醒来，做出明确的选择。", "love": "看清感情的真相，做出清醒的决定。", "career": "明确职业方向，开始实际行动。", "health": "放弃不切实际的健康幻想，制定可行计划。"},
+          "en": {"general": "Awakening from fantasy. Making clear choices.", "love": "Seeing relationship truth clearly. Making sober decisions.", "career": "Clear career direction. Starting actual action.", "health": "Giving up unrealistic health fantasies. Making feasible plans."}
+        }
+      },
+      "element": "water"
+    },
+    {
+      "id": "cups-8",
+      "name": {"zh": "圣杯八", "en": "Eight of Cups"},
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 8,
+      "image": "cups-8.jpg",
+      "keywords": {"zh": ["放弃", "离开", "追寻"], "en": ["abandonment", "departure", "seeking"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "离开不再满足的事物，去寻找更有意义的东西。", "love": "离开不满足的感情，寻找真正的幸福。", "career": "离开稳定但不满足的工作，追求梦想。", "health": "放弃不健康的习惯，寻找更好的生活方式。"},
+          "en": {"general": "Leaving things that no longer satisfy. Seeking more meaningful things.", "love": "Leaving unsatisfying relationship. Seeking true happiness.", "career": "Leaving stable but unsatisfying job. Pursuing dreams.", "health": "Giving up unhealthy habits. Finding better lifestyle."}
+        },
+        "reversed": {
+          "zh": {"general": "害怕离开舒适区，留在不满足的环境中。", "love": "明知感情不幸福却不敢离开，害怕孤独。", "career": "因工作稳定而不敢追求真正的热情。", "health": "明知习惯有害却难以戒除。"},
+          "en": {"general": "Fear of leaving comfort zone. Staying in unsatisfying environment.", "love": "Knowing relationship unhappy but afraid to leave. Fear of loneliness.", "career": "Not pursuing true passion because of job stability.", "health": "Knowing habits harmful but hard to quit."}
+        }
+      },
+      "element": "water"
+    },
+    {
+      "id": "cups-9",
+      "name": {"zh": "圣杯九", "en": "Nine of Cups"},
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 9,
+      "image": "cups-9.jpg",
+      "keywords": {"zh": ["满足", "幸福", "愿望"], "en": ["satisfaction", "happiness", "wishes"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "愿望实现，内心满足幸福。享受生活的馈赠。", "love": "感情美满，彼此满足和幸福。", "career": "事业成功，得到想要的一切。", "health": "身心健康，生活质量很高。"},
+          "en": {"general": "Wishes fulfilled. Inner satisfaction and happiness. Enjoy life's gifts.", "love": "Relationship blissful. Mutual satisfaction and happiness.", "career": "Career success. Got everything wanted.", "health": "Physical and mental health. High quality of life."}
+        },
+        "reversed": {
+          "zh": {"general": "愿望未实现，或得到后感到空虚。需要更深层的满足。", "love": "感情表面美满但缺乏深度，或要求过高。", "career": "成功后感到空虚，需要找到真正的意义。", "health": "过度放纵影响健康，需要节制。"},
+          "en": {"general": "Wishes unfulfilled. Or feeling empty after getting them. Need deeper satisfaction.", "love": "Relationship appears blissful but lacks depth. Or too demanding.", "career": "Feeling empty after success. Need to find true meaning.", "health": "Excessive indulgence affects health. Need moderation."}
+        }
+      },
+      "element": "water"
+    },
+    {
+      "id": "cups-10",
+      "name": {"zh": "圣杯十", "en": "Ten of Cups"},
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 10,
+      "image": "cups-10.jpg",
+      "keywords": {"zh": ["圆满", "家庭", "和谐"], "en": ["fulfillment", "family", "harmony"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "家庭和情感的圆满，和谐幸福的关系。", "love": "感情修成正果，建立美满家庭。", "career": "工作与家庭和谐平衡，获得双重满足。", "health": "家庭和谐带来身心健康。"},
+          "en": {"general": "Family and emotional fulfillment. Harmonious and happy relationships.", "love": "Relationship reaches fulfillment. Building happy family.", "career": "Work and family in harmonious balance. Dual satisfaction.", "health": "Family harmony brings physical and mental health."}
+        },
+        "reversed": {
+          "zh": {"general": "家庭或关系不和谐，理想与现实的差距。", "love": "感情问题影响家庭，或家人干涉感情。", "career": "工作与家庭冲突，难以兼顾。", "health": "家庭矛盾影响身心健康。"},
+          "en": {"general": "Family or relationship disharmony. Gap between ideal and reality.", "love": "Relationship issues affect family. Or family interferes with relationship.", "career": "Work and family conflict. Hard to balance.", "health": "Family conflicts affect physical and mental health."}
+        }
+      },
+      "element": "water"
+    },
+    {
+      "id": "cups-page",
+      "name": {"zh": "圣杯侍从", "en": "Page of Cups"},
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "page",
+      "image": "cups-page.jpg",
+      "keywords": {"zh": ["敏感", "创意", "消息"], "en": ["sensitivity", "creativity", "message"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "敏感而富有想象力，可能有情感方面的好消息。", "love": "新的浪漫消息，或暗恋的人有所回应。", "career": "创意灵感涌现，可能有好的工作机会。", "health": "关注情绪和心理健康，倾听内心。"},
+          "en": {"general": "Sensitive and imaginative. Possible good news regarding emotions.", "love": "New romantic message. Or crush responds.", "career": "Creative inspiration flowing. Possible good job opportunity.", "health": "Focus on emotional and mental health. Listen to inner self."}
+        },
+        "reversed": {
+          "zh": {"general": "情感过度敏感，容易受伤。好消息被延迟。", "love": "暗恋无果，或收到令人失望的消息。", "career": "创意受阻，工作机会落空。", "health": "情绪波动大，需要学会情绪管理。"},
+          "en": {"general": "Overly emotionally sensitive. Easily hurt. Good news delayed.", "love": "Unrequited love. Or receiving disappointing news.", "career": "Creativity blocked. Job opportunity falls through.", "health": "Emotional volatility. Need to learn emotion management."}
+        }
+      },
+      "element": "water"
+    },
+    {
+      "id": "cups-knight",
+      "name": {"zh": "圣杯骑士", "en": "Knight of Cups"},
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "knight",
+      "image": "cups-knight.jpg",
+      "keywords": {"zh": ["浪漫", "追求者", "理想"], "en": ["romance", "suitor", "idealism"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "浪漫的追求者，充满理想和魅力。带着爱的邀约。", "love": "浪漫的追求者出现，或主动追求心仪的人。", "career": "追随内心的热情，追求理想的工作。", "health": "关注身心感受，用温和的方式改善健康。"},
+          "en": {"general": "Romantic pursuer. Full of ideals and charm. Bringing invitation of love.", "love": "Romantic suitor appears. Or actively pursuing someone.", "career": "Following inner passion. Pursuing ideal work.", "health": "Focusing on body-mind feelings. Improving health gently."}
+        },
+        "reversed": {
+          "zh": {"general": "不成熟的情感，逃避责任或承诺。", "love": "追求者不够认真，或逃避感情责任。", "career": "逃避现实，过于理想化而缺乏行动力。", "health": "忽视身体信号，沉溺于逃避现实的活动。"},
+          "en": {"general": "Immature emotions. Avoiding responsibility or commitment.", "love": "Suitor not serious enough. Or avoiding relationship responsibility.", "career": "Escaping reality. Too idealistic without action.", "health": "Ignoring body signals. Indulging in reality-escaping activities."}
+        }
+      },
+      "element": "water"
+    },
+    {
+      "id": "cups-queen",
+      "name": {"zh": "圣杯皇后", "en": "Queen of Cups"},
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "queen",
+      "image": "cups-queen.jpg",
+      "keywords": {"zh": ["关爱", "直觉", "温柔"], "en": ["caring", "intuition", "gentleness"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "温柔而有同情心，直觉敏锐。滋养他人的人。", "love": "在感情中充满关爱，理解和支持伴侣。", "career": "善于照顾团队，创造和谐的工作环境。", "health": "关注情绪健康，用爱与关怀滋养自己。"},
+          "en": {"general": "Gentle and compassionate. Keen intuition. Person who nurtures others.", "love": "Full of care in relationship. Understanding and supporting partner.", "career": "Good at caring for team. Creating harmonious work environment.", "health": "Focusing on emotional health. Nourishing self with love and care."}
+        },
+        "reversed": {
+          "zh": {"general": "情感过度依赖，情绪不稳定或被情绪控制。", "love": "感情中过于依赖，或情绪化影响关系。", "career": "情绪影响工作，过于敏感而难以合作。", "health": "情绪问题严重，需要专业帮助。"},
+          "en": {"general": "Emotional over-dependence. Mood instability. Controlled by emotions.", "love": "Too dependent in relationship. Or emotions affect relationship.", "career": "Emotions affecting work. Too sensitive to cooperate.", "health": "Serious emotional issues. Need professional help."}
+        }
+      },
+      "element": "water"
+    },
+    {
+      "id": "cups-king",
+      "name": {"zh": "圣杯国王", "en": "King of Cups"},
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "king",
+      "image": "cups-king.jpg",
+      "keywords": {"zh": ["智慧", "平衡", "情感成熟"], "en": ["wisdom", "balance", "emotional maturity"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "情感成熟且有智慧，能平衡理性与感性。", "love": "成熟稳重的伴侣，能给予情感支持。", "career": "善于处理人际关系，团队领导能力强。", "health": "身心平衡，情绪管理能力出色。"},
+          "en": {"general": "Emotionally mature and wise. Able to balance reason and emotion.", "love": "Mature and stable partner. Can provide emotional support.", "career": "Good at handling relationships. Strong team leadership.", "health": "Mind-body balance. Excellent emotion management."}
+        },
+        "reversed": {
+          "zh": {"general": "情感压抑或操纵他人，情绪管理失衡。", "love": "用情感操控伴侣，或情感冷漠。", "career": "利用人际关系谋私利，缺乏真诚。", "health": "压抑情绪导致身心问题，需要释放。"},
+          "en": {"general": "Emotional suppression or manipulation. Emotional management imbalance.", "love": "Using emotions to manipulate partner. Or emotional coldness.", "career": "Using relationships for personal gain. Lack of sincerity.", "health": "Suppressed emotions cause mind-body issues. Need release."}
+        }
+      },
+      "element": "water"
+    },
+    {
+      "id": "swords-ace",
+      "name": {"zh": "宝剑王牌", "en": "Ace of Swords"},
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 1,
+      "image": "swords-ace.jpg",
+      "keywords": {"zh": [" clarity", "突破", "真相"], "en": ["clarity", "breakthrough", "truth"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "思想清晰，突破性的洞见。真相大白，正义得到伸张。", "love": "感情中的真相被揭示，沟通变得清晰。", "career": "新的想法或计划，事业上的重大突破。", "health": "诊断明确，找到问题的根源。"},
+          "en": {"general": "Mental clarity, breakthrough insight. Truth revealed. Justice served.", "love": "Truth in relationship revealed. Communication becomes clear.", "career": "New idea or plan. Major career breakthrough.", "health": "Clear diagnosis. Root of problem found."}
+        },
+        "reversed": {
+          "zh": {"general": "思维混乱，真相被扭曲或隐藏。", "love": "误解或沟通不畅，真相难以厘清。", "career": "想法受阻，计划难以推进。", "health": "诊断不明，需要进一步检查。"},
+          "en": {"general": "Mental confusion. Truth distorted or hidden.", "love": "Misunderstanding or poor communication. Truth hard to clarify.", "career": "Ideas blocked. Plans difficult to advance.", "health": "Unclear diagnosis. Further examination needed."}
+        }
+      },
+      "element": "air"
+    },
+    {
+      "id": "swords-2",
+      "name": {"zh": "宝剑二", "en": "Two of Swords"},
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 2,
+      "image": "swords-2.jpg",
+      "keywords": {"zh": ["僵局", "抉择", "逃避"], "en": ["stalemate", "decision", "avoidance"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "面临困难的选择，无法做出决定。需要平衡对立的观点。", "love": "感情陷入僵局，双方都不愿退让。", "career": "两难的选择，需要权衡利弊后决定。", "health": "面对治疗方案的选择，难以取舍。"},
+          "en": {"general": "Facing difficult choice. Unable to decide. Need to balance opposing views.", "love": "Relationship in stalemate. Neither side willing to compromise.", "career": "Dilemma. Need to weigh pros and cons before deciding.", "health": "Facing treatment options. Hard to choose."}
+        },
+        "reversed": {
+          "zh": {"general": "僵局被打破，做出艰难的决定。", "love": "打破僵局，愿意沟通和妥协。", "career": "做出决定，结束拖延的状态。", "health": "选择治疗方案，开始积极治疗。"},
+          "en": {"general": "Stalemate broken. Difficult decision made.", "love": "Breaking stalemate. Willing to communicate and compromise.", "career": "Decision made. Ending procrastination.", "health": "Treatment chosen. Beginning active treatment."}
+        }
+      },
+      "element": "air"
+    },
+    {
+      "id": "swords-3",
+      "name": {"zh": "宝剑三", "en": "Three of Swords"},
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 3,
+      "image": "swords-3.jpg",
+      "keywords": {"zh": ["心痛", "悲伤", "失望"], "en": ["heartbreak", "sorrow", "disappointment"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "心碎和悲伤，痛苦的真相。但痛苦是疗愈的开始。", "love": "失恋或感情背叛，深刻的心痛。", "career": "工作上的重大失败或失望。", "health": "身体或心理的创伤，需要时间疗愈。"},
+          "en": {"general": "Heartbreak and grief. Painful truth. But pain is beginning of healing.", "love": "Breakup or betrayal. Deep heartache.", "career": "Major work failure or disappointment.", "health": "Physical or psychological trauma. Needs time to heal."}
+        },
+        "reversed": {
+          "zh": {"general": "从痛苦中恢复，原谅自己和他人。", "love": "从失恋中走出来，心伤开始愈合。", "career": "从失败中恢复，重新找到方向。", "health": "康复进展顺利，痛苦减轻。"},
+          "en": {"general": "Recovering from pain. Forgiving self and others.", "love": "Coming out of breakup. Heart beginning to heal.", "career": "Recovering from failure. Finding direction again.", "health": "Recovery progressing well. Pain reducing."}
+        }
+      },
+      "element": "air"
+    },
+    {
+      "id": "swords-4",
+      "name": {"zh": "宝剑四", "en": "Four of Swords"},
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 4,
+      "image": "swords-4.jpg",
+      "keywords": {"zh": ["休息", "恢复", "冥想"], "en": ["rest", "recovery", "meditation"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "需要休息和恢复，暂时停止思考和行动。", "love": "感情中需要空间，暂时冷静一下。", "career": "工作压力大，需要休息调整。", "health": "身体需要静养，好好休息促进恢复。"},
+          "en": {"general": "Need rest and recovery. Temporarily stop thinking and acting.", "love": "Need space in relationship. Cool down temporarily.", "career": "High work pressure. Need rest and adjustment.", "health": "Body needs recuperation. Good rest promotes recovery."}
+        },
+        "reversed": {
+          "zh": {"general": "休息结束，重新投入活动。恢复活力。", "love": "冷静期结束，重新开始沟通。", "career": "休息后重返工作，精力充沛。", "health": "恢复期结束，健康状况好转。"},
+          "en": {"general": "Rest ending. Re-engaging in activities. Regaining vitality.", "love": "Cooling period over. Restarting communication.", "career": "Returning to work after rest. Full of energy.", "health": "Recovery period over. Health condition improving."}
+        }
+      },
+      "element": "air"
+    },
+    {
+      "id": "swords-5",
+      "name": {"zh": "宝剑五", "en": "Five of Swords"},
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 5,
+      "image": "swords-5.jpg",
+      "keywords": {"zh": ["冲突", "胜利", "代价"], "en": ["conflict", "victory", "cost"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "赢得战斗但失去关系，胜利是有代价的。", "love": "感情中的权力斗争，赢了道理输了感情。", "career": "职场斗争胜利，但可能得罪人或失去合作。", "health": "不顾身体警告，强行取得短期成果。"},
+          "en": {"general": "Winning battle but losing relationship. Victory comes at a cost.", "love": "Power struggle in relationship. Won argument but lost relationship.", "career": "Workplace conflict victory. But may offend people or lose cooperation.", "health": "Ignoring body warnings. Forcing short-term results."}
+        },
+        "reversed": {
+          "zh": {"general": "避免冲突，寻求和解。修复关系。", "love": "停止争斗，尝试修复感情。", "career": "化解职场矛盾，重建合作关系。", "health": "听从身体信号，停止过度消耗。"},
+          "en": {"general": "Avoiding conflict. Seeking reconciliation. Repairing relationships.", "love": "Stopping fighting. Trying to repair relationship.", "career": "Resolving workplace conflicts. Rebuilding cooperative relations.", "health": "Listening to body signals. Stopping overexertion."}
+        }
+      },
+      "element": "air"
+    },
+    {
+      "id": "swords-6",
+      "name": {"zh": "宝剑六", "en": "Six of Swords"},
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 6,
+      "image": "swords-6.jpg",
+      "keywords": {"zh": ["过渡", "离开", "疗愈"], "en": ["transition", "departure", "healing"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "离开困难的环境，向更好的地方过渡。疗愈之旅。", "love": "离开痛苦的感情，寻找更好的未来。", "career": "离开不满意的工作，寻找新机会。", "health": "离开不健康的环境，开始康复之路。"},
+          "en": {"general": "Leaving difficult situation. Transitioning to better place. Healing journey.", "love": "Leaving painful relationship. Seeking better future.", "career": "Leaving unsatisfying job. Seeking new opportunities.", "health": "Leaving unhealthy environment. Beginning road to recovery."}
+        },
+        "reversed": {
+          "zh": {"general": "过渡困难，难以放下过去。旅程延迟。", "love": "无法离开痛苦的关系，或复合困难。", "career": "离开的工作或转型遇到阻碍。", "health": "康复过程遇到挫折，进展缓慢。"},
+          "en": {"general": "Difficult transition. Hard to let go of past. Journey delayed.", "love": "Unable to leave painful relationship. Or reconciliation difficult.", "career": "Leaving job or transition encounters obstacles.", "health": "Recovery process encounters setbacks. Slow progress."}
+        }
+      },
+      "element": "air"
+    },
+    {
+      "id": "swords-7",
+      "name": {"zh": "宝剑七", "en": "Seven of Swords"},
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 7,
+      "image": "swords-7.jpg",
+      "keywords": {"zh": ["欺骗", "策略", "秘密"], "en": ["deception", "strategy", "secrets"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "需要策略和计谋，或有秘密需要保守。小心欺骗。", "love": "感情中有隐瞒或不坦诚，或需要隐私空间。", "career": "需要策略应对竞争，小心办公室政治。", "health": "可能隐瞒病情或忽视健康警告。"},
+          "en": {"general": "Need strategy and cunning. Or have secrets to keep. Beware of deception.", "love": "Concealment or dishonesty in relationship. Or need privacy space.", "career": "Need strategy to deal with competition. Beware of office politics.", "health": "Possibly hiding illness or ignoring health warnings."}
+        },
+        "reversed": {
+          "zh": {"general": "欺骗被揭穿，秘密被揭露。放弃欺骗行为。", "love": "隐瞒被发现，需要坦诚沟通。", "career": "不当手段被揭露，需要重新建立信任。", "health": "面对真实的健康状况，停止自我欺骗。"},
+          "en": {"general": "Deception exposed. Secrets revealed. Abandoning deceitful behavior.", "love": "Concealment discovered. Need honest communication.", "career": "Improper means exposed. Need to rebuild trust.", "health": "Facing true health condition. Stop self-deception."}
+        }
+      },
+      "element": "air"
+    },
+    {
+      "id": "swords-8",
+      "name": {"zh": "宝剑八", "en": "Eight of Swords"},
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 8,
+      "image": "swords-8.jpg",
+      "keywords": {"zh": ["束缚", "限制", "自我设限"], "en": ["restriction", "limitation", "self-imposed"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "感到被困，但束缚往往是自己加上的。需要改变思维。", "love": "感情中感到被困，恐惧阻止你离开或改变。", "career": "感到工作受限，但实际上有更多选择。", "health": "恐惧限制了你的行动，需要克服心理障碍。"},
+          "en": {"general": "Feeling trapped. But束缚往往是自己加上的。需要改变思维。", "love": "Feeling trapped in relationship. Fear prevents leaving or changing.", "career": "Feeling restricted at work. But actually more choices available.", "health": "Fear limits your actions. Need to overcome psychological barriers."}
+        },
+        "reversed": {
+          "zh": {"general": "挣脱束缚，重获自由。走出自我设限。", "love": "摆脱恐惧，做出改变或离开的决定。", "career": "突破限制，找到新的可能性。", "health": "克服恐惧，积极面对健康挑战。"},
+          "en": {"general": "Breaking free from束缚. Regaining freedom.走出自我设限。", "love": "Overcoming fear. Making decision to change or leave.", "career": "Breaking through limitations. Finding new possibilities.", "health": "Overcoming fear. Facing health challenges positively."}
+        }
+      },
+      "element": "air"
+    },
+    {
+      "id": "swords-9",
+      "name": {"zh": "宝剑九", "en": "Nine of Swords"},
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 9,
+      "image": "swords-9.jpg",
+      "keywords": {"zh": ["焦虑", "噩梦", "内疚"], "en": ["anxiety", "nightmares", "guilt"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "极度的焦虑和痛苦，失眠和噩梦。需要寻求帮助。", "love": "感情带来巨大压力和焦虑，痛苦难以入睡。", "career": "工作压力导致严重焦虑，影响身心健康。", "health": "心理健康问题严重，需要专业治疗。"},
+          "en": {"general": "Extreme anxiety and pain. Insomnia and nightmares. Need to seek help.", "love": "Relationship causing great stress and anxiety. Pain affecting sleep.", "career": "Work stress causing severe anxiety. Affecting physical and mental health.", "health": "Serious mental health issues. Need professional treatment."}
+        },
+        "reversed": {
+          "zh": {"general": "焦虑减轻，开始走出阴霾。寻求希望和帮助。", "love": "感情压力减轻，开始放下担忧。", "career": "工作压力缓解，找到应对方法。", "健康": "心理健康改善，睡眠质量提高。"},
+          "en": {"general": "Anxiety reducing. Beginning to emerge from darkness. Seeking hope and help.", "love": "Relationship stress reducing. Starting to let go of worries.", "career": "Work pressure easing. Finding coping methods.", "health": "Mental health improving. Sleep quality improving."}
+        }
+      },
+      "element": "air"
+    },
+    {
+      "id": "swords-10",
+      "name": {"zh": "宝剑十", "en": "Ten of Swords"},
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 10,
+      "image": "swords-10.jpg",
+      "keywords": {"zh": ["结束", "痛苦", "重生"], "en": ["endings", "pain", "rebirth"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "痛苦的结束，但也意味着新的开始。最坏的情况已经过去。", "love": "感情彻底结束，痛苦的终结。", "career": "事业遭遇重大挫折或结束，一切归零。", "健康": "身心承受巨大痛苦，但即将开始恢复。"},
+          "en": {"general": "Painful ending. But also means new beginning. Worst is over.", "love": "Relationship completely ended. Painful conclusion.", "career": "Career suffered major setback or ending. Back to zero.", "health": "Body and mind endured great pain. But recovery about to begin."}
+        },
+        "reversed": {
+          "zh": {"general": "从痛苦中恢复，最坏的情况正在好转。", "love": "从失恋中恢复，重新开始新的生活。", "career": "从失败中站起来，寻找新的机会。", "健康": "康复开始，身体逐渐恢复。"},
+          "en": {"general": "Recovering from pain. Worst situation improving.", "love": "Recovering from breakup. Starting new life.", "career": "Getting up from failure. Seeking new opportunities.", "health": "Recovery beginning. Body gradually recovering."}
+        }
+      },
+      "element": "air"
+    },
+    {
+      "id": "swords-page",
+      "name": {"zh": "宝剑侍从", "en": "Page of Swords"},
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "page",
+      "image": "swords-page.jpg",
+      "keywords": {"zh": ["好奇", "警觉", "消息"], "en": ["curiosity", "vigilance", "message"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "充满好奇心，警觉而敏锐。可能有重要的消息。", "love": "新的想法或沟通方式，好奇探索感情。", "career": "新的学习机会或消息，保持警觉。", "健康": "关注身体信号，保持警觉预防问题。"},
+          "en": {"general": "Full of curiosity. Vigilant and sharp. May have important message.", "love": "New ideas or communication methods. Curiously exploring relationship.", "career": "New learning opportunity or message. Stay alert.", "health": "Pay attention to body signals. Stay alert to prevent issues."}
+        },
+        "reversed": {
+          "zh": {"general": "过于好奇或多疑，传播谣言或闲言碎语。", "love": "过度猜疑影响感情，缺乏信任。", "career": "消息不灵通或误判形势，需要谨慎。", "健康": "过度焦虑或疑病，影响心理健康。"},
+          "en": {"general": "Too curious or suspicious. Spreading rumors or gossip.", "love": "Excessive suspicion affects relationship. Lack of trust.", "career": "Poor information or misjudgment. Need caution.", "health": "Excessive anxiety or hypochondria. Affects mental health."}
+        }
+      },
+      "element": "air"
+    },
+    {
+      "id": "swords-knight",
+      "name": {"zh": "宝剑骑士", "en": "Knight of Swords"},
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "knight",
+      "image": "swords-knight.jpg",
+      "keywords": {"zh": ["果断", "行动", "激进"], "en": ["decisiveness", "action", "aggression"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "果断而迅速的行动，追求真相和正义。", "love": "直接表达感情，迅速推进关系。", "career": "果断决策，迅速推进项目。", "健康": "积极面对健康问题，迅速采取行动。"},
+          "en": {"general": "Decisive and rapid action. Pursuing truth and justice.", "love": "Directly expressing feelings. Rapidly advancing relationship.", "career": "Decisive decision-making. Rapidly advancing projects.", "health": "Facing health issues positively. Taking rapid action."}
+        },
+        "reversed": {
+          "zh": {"general": "鲁莽冲动，缺乏计划。言语伤人。", "love": "感情中过于急躁，缺乏耐心。", "career": "冲动决策导致问题，需要深思熟虑。", "健康": "急于求成，可能采取极端方法。"},
+          "en": {"general": "Reckless and impulsive. Lack of planning. Hurting with words.", "love": "Too hasty in relationship. Lack of patience.", "career": "Impulsive decisions cause problems. Need careful thought.", "health": "Too eager for quick results. May take extreme methods."}
+        }
+      },
+      "element": "air"
+    },
+    {
+      "id": "swords-queen",
+      "name": {"zh": "宝剑皇后", "en": "Queen of Swords"},
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "queen",
+      "image": "swords-queen.jpg",
+      "keywords": {"zh": ["独立", "智慧", "清晰"], "en": ["independence", "wisdom", "clarity"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "独立而理智，清晰的思维和判断力。坦诚直接。", "love": "在感情中保持独立和理智，沟通直接坦诚。", "career": "以智慧和清晰的思维领导，公正客观。", "健康": "理智面对健康问题，做出明智决策。"},
+          "en": {"general": "Independent and rational. Clear thinking and judgment. Frank and direct.", "love": "Maintaining independence and rationality in relationship. Direct and honest communication.", "career": "Leading with wisdom and clear thinking. Fair and objective.", "health": "Facing health issues rationally. Making wise decisions."}
+        },
+        "reversed": {
+          "zh": {"general": "过于冷酷或严厉，情感疏离。", "love": "感情中过于理性，缺乏温情。", "career": "过于严苛，缺乏同理心影响团队。", "健康": "忽视情感健康，只关注身体指标。"},
+          "en": {"general": "Too cold or harsh. Emotional detachment.", "love": "Too rational in relationship. Lacking warmth.", "career": "Too strict. Lack of empathy affects team.", "health": "Ignoring emotional health. Only focusing on physical indicators."}
+        }
+      },
+      "element": "air"
+    },
+    {
+      "id": "swords-king",
+      "name": {"zh": "宝剑国王", "en": "King of Swords"},
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "king",
+      "image": "swords-king.jpg",
+      "keywords": {"zh": ["权威", "公正", "理智"], "en": ["authority", "justice", "intellect"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "公正而有权威，理智而果断的领导者。", "love": "成熟理智的伴侣，给予清晰的指导。", "career": "公正的领导者，以理智和智慧管理团队。", "健康": "理性制定健康计划，严格执行。"},
+          "en": {"general": "Fair and authoritative. Rational and decisive leader.", "love": "Mature and rational partner. Providing clear guidance.", "career": "Fair leader. Managing team with reason and wisdom.", "health": "Rationally making health plan. Strictly executing."}
+        },
+        "reversed": {
+          "zh": {"general": "滥用权力，冷酷无情，操纵他人。", "love": "用理智操控感情，缺乏真诚。", "career": "独裁专断，不讲道理的管理方式。", "健康": "过于严格的健康计划，缺乏弹性。"},
+          "en": {"general": "Abusing power. Ruthless. Manipulating others.", "love": "Using reason to manipulate relationship. Lacking sincerity.", "career": "Dictatorial and unreasonable management style.", "health": "Too strict health plan. Lacking flexibility."}
+        }
+      },
+      "element": "air"
+    },
+    {
+      "id": "pentacles-ace",
+      "name": {"zh": "星币王牌", "en": "Ace of Pentacles"},
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 1,
+      "image": "pentacles-ace.jpg",
+      "keywords": {"zh": ["机会", "财富", "实现"], "en": ["opportunity", "wealth", "manifestation"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "新的物质机会，财富和成功的种子。脚踏实地实现目标。", "love": "感情进入稳定务实阶段，物质基础稳固。", "career": "新的工作或商业机会，财务前景良好。", "health": "身体健康基础良好，继续保持。"},
+          "en": {"general": "New material opportunity. Seed of wealth and success. Achieve goals practically.", "love": "Relationship enters stable and practical phase. Solid material foundation.", "career": "New job or business opportunity. Good financial prospects.", "health": "Good physical health foundation. Keep it up."}
+        },
+        "reversed": {
+          "zh": {"general": "错失机会，财务损失或浪费。需要更务实。", "love": "物质问题影响感情，或关系缺乏实质。", "career": "财务或工作机会落空，需要重新规划。", "健康": "忽视身体健康基础，需要关注。"},
+          "en": {"general": "Missed opportunity. Financial loss or waste. Need to be more practical.", "love": "Material issues affect relationship. Or relationship lacks substance.", "career": "Financial or job opportunity falls through. Need to replan.", "health": "Neglecting physical health foundation. Need attention."}
+        }
+      },
+      "element": "earth"
+    },
+    {
+      "id": "pentacles-2",
+      "name": {"zh": "星币二", "en": "Two of Pentacles"},
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 2,
+      "image": "pentacles-2.jpg",
+      "keywords": {"zh": ["平衡", "多任务", "适应"], "en": ["balance", "multitasking", "adaptability"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "在多个任务或责任间寻找平衡，灵活应对变化。", "love": "平衡感情和其他生活方面，找到和谐点。", "career": "同时处理多个项目，需要良好的时间管理。", "健康": "平衡工作与健康，保持生活的各方面协调。"},
+          "en": {"general": "Finding balance among multiple tasks or responsibilities. Flexibly adapting to changes.", "love": "Balancing relationship and other life aspects. Finding harmony.", "career": "Handling multiple projects simultaneously. Need good time management.", "health": "Balancing work and health. Keeping all aspects of life coordinated."}
+        },
+        "reversed": {
+          "zh": {"general": "失去平衡，难以应对多重压力。需要简化生活。", "love": "无法平衡感情和生活，关系受到影响。", "career": "工作负担过重，难以兼顾所有任务。", "健康": "生活失衡影响健康，需要重新调整。"},
+          "en": {"general": "Losing balance. Difficult to handle multiple pressures. Need to simplify life.", "love": "Unable to balance relationship and life. Relationship affected.", "career": "Work overload. Hard to manage all tasks.", "health": "Life imbalance affects health. Need readjustment."}
+        }
+      },
+      "element": "earth"
+    },
+    {
+      "id": "pentacles-3",
+      "name": {"zh": "星币三", "en": "Three of Pentacles"},
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 3,
+      "image": "pentacles-3.jpg",
+      "keywords": {"zh": ["合作", "技能", "认可"], "en": ["collaboration", "skill", "recognition"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "团队合作成功，技能得到认可。共同努力创造佳绩。", "love": "共同经营感情，彼此欣赏和认可。", "career": "团队合作出色，专业能力得到肯定。", "健康": "团队运动或集体健康活动带来好处。"},
+          "en": {"general": "Teamwork success. Skills recognized. Joint efforts create excellent results.", "love": "Working together on relationship. Mutual appreciation and recognition.", "career": "Excellent teamwork. Professional abilities affirmed.", "health": "Team sports or group health activities bring benefits."}
+        },
+        "reversed": {
+          "zh": {"general": "合作不顺，技能不被认可。团队内部有分歧。", "love": "感情中付出不被认可，或缺乏共同目标。", "career": "团队合作有问题，努力未得到应有回报。", "健康": "独自进行健康计划，缺乏支持。"},
+          "en": {"general": "Cooperation not smooth. Skills not recognized. Internal team disagreements.", "love": "Efforts in relationship not recognized. Or lack of common goals.", "career": "Teamwork issues. Efforts not duly rewarded.", "health": "Doing health plan alone. Lack of support."}
+        }
+      },
+      "element": "earth"
+    },
+    {
+      "id": "pentacles-4",
+      "name": {"zh": "星币四", "en": "Four of Pentacles"},
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 4,
+      "image": "pentacles-4.jpg",
+      "keywords": {"zh": ["保守", "控制", "安全"], "en": ["conservatism", "control", "security"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "谨慎管理资源，追求财务安全。控制开支和欲望。", "love": "在感情中谨慎付出，保护自己不受伤害。", "career": "保守的财务管理，确保事业稳定。", "健康": "谨慎对待健康，避免冒险行为。"},
+          "en": {"general": "Carefully managing resources. Pursuing financial security. Controlling expenses and desires.", "love": "Cautious about giving in relationship. Protecting self from hurt.", "career": "Conservative financial management. Ensuring career stability.", "health": "Cautious about health. Avoiding risky behavior."}
+        },
+        "reversed": {
+          "zh": {"general": "过于吝啬，害怕失去。需要学会分享和放手。", "love": "过度控制或防备，影响感情发展。", "career": "过于保守错失机会，或因贪婪而损失。", "健康": "过度谨慎影响生活质量，适度放松。"},
+          "en": {"general": "Too stingy. Fear of loss. Need to learn to share and let go.", "love": "Excessive control or defense. Affecting relationship development.", "career": "Too conservative misses opportunities. Or losses due to greed.", "health": "Excessive caution affects quality of life. Relax moderately."}
+        }
+      },
+      "element": "earth"
+    },
+    {
+      "id": "pentacles-5",
+      "name": {"zh": "星币五", "en": "Five of Pentacles"},
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 5,
+      "image": "pentacles-5.jpg",
+      "keywords": {"zh": ["贫困", "困难", "孤立"], "en": ["poverty", "hardship", "isolation"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "经历困难时期，感到匮乏和孤立。但帮助其实就在附近。", "love": "感情遭遇困境，感到孤独和不被理解。", "career": "财务困难或失业，事业低谷期。", "健康": "健康问题导致生活质量下降，需要帮助。"},
+          "en": {"general": "Experiencing difficult times. Feeling deprived and isolated. But help is nearby.", "love": "Relationship in difficulty. Feeling lonely and misunderstood.", "career": "Financial difficulties or unemployment. Career low point.", "health": "Health issues reducing quality of life. Need help."}
+        },
+        "reversed": {
+          "zh": {"general": "困难开始好转，找到帮助和支持。走出困境。", "love": "感情困境改善，重新找到依靠。", "career": "财务状况改善，找到新的工作或收入来源。", "健康": "健康状况好转，找到治疗方法。"},
+          "en": {"general": "Difficulties beginning to improve. Finding help and support. Emerging from困境.", "love": "Relationship困境improving. Finding reliance again.", "career": "Financial situation improving. Finding new job or income source.", "health": "Health condition improving. Finding treatment method."}
+        }
+      },
+      "element": "earth"
+    },
+    {
+      "id": "pentacles-6",
+      "name": {"zh": "星币六", "en": "Six of Pentacles"},
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 6,
+      "image": "pentacles-6.jpg",
+      "keywords": {"zh": ["给予", "接受", "平衡"], "en": ["giving", "receiving", "balance"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "慷慨给予或接受帮助，资源和能量的流动。", "love": "感情中相互给予，关系平衡和谐。", "career": "给予或获得支持，互利共赢。", "健康": "分享健康资源或知识，帮助他人也帮助自己。"},
+          "en": {"general": "Generously giving or receiving help. Flow of resources and energy.", "love": "Mutual giving in relationship. Balanced and harmonious.", "career": "Giving or receiving support. Mutual benefit.", "health": "Sharing health resources or knowledge. Helping others also helps self."}
+        },
+        "reversed": {
+          "zh": {"general": "给予或接受失衡，可能有条件或控制。", "love": "感情中付出不对等，或带有附加条件。", "career": "不公平的资源分配，或被利用。", "健康": "健康资源分配不均，需要寻求帮助。"},
+          "en": {"general": "Imbalance in giving or receiving. May have conditions or control.", "love": "Unequal giving in relationship. Or with attached conditions.", "career": "Unfair resource distribution. Or being taken advantage of.", "health": "Unequal distribution of health resources. Need to seek help."}
+        }
+      },
+      "element": "earth"
+    },
+    {
+      "id": "pentacles-7",
+      "name": {"zh": "星币七", "en": "Seven of Pentacles"},
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 7,
+      "image": "pentacles-7.jpg",
+      "keywords": {"zh": ["评估", "等待", "投资"], "en": ["assessment", "waiting", "investment"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "耐心等待成果的收获期，评估投资的回报。", "love": "感情进入稳定期，评估关系的发展方向。", "career": "项目和投资的回报期，需要耐心等待。", "健康": "长期健康计划开始见效，坚持就是胜利。"},
+          "en": {"general": "Patiently waiting for harvest period. Assessing return on investment.", "love": "Relationship entering stable phase. Assessing direction.", "career": "Project and investment return period. Need patience.", "health": "Long-term health plan beginning to show results. Persistence is victory."}
+        },
+        "reversed": {
+          "zh": {"general": "投资回报不如预期，或过于焦虑等待。", "love": "对感情现状不满，考虑是否值得继续投入。", "career": "项目回报不如预期，需要调整策略。", "健康": "健康改善不如预期，需要调整计划。"},
+          "en": {"general": "Investment returns not as expected. Or too anxious waiting.", "love": "Dissatisfied with relationship status. Considering if worth continuing.", "career": "Project returns not as expected. Need strategy adjustment.", "health": "Health improvement not as expected. Need plan adjustment."}
+        }
+      },
+      "element": "earth"
+    },
+    {
+      "id": "pentacles-8",
+      "name": {"zh": "星币八", "en": "Eight of Pentacles"},
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 8,
+      "image": "pentacles-8.jpg",
+      "keywords": {"zh": ["专注", "技能", "努力"], "en": ["dedication", "skill", "effort"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "专注精进，努力工作提升技能。工匠精神。", "love": "用心经营感情，注重细节和质量。", "career": "专注提升专业能力，努力工作获得认可。", "健康": "专注健康计划，严格执行达到目标。"},
+          "en": {"general": "Dedicated refinement. Working hard to improve skills. Craftsman spirit.", "love": "Carefully managing relationship. Focusing on details and quality.", "career": "Focusing on improving professional abilities. Working hard for recognition.", "health": "Focusing on health plan. Strict execution to achieve goals."}
+        },
+        "reversed": {
+          "zh": {"general": "缺乏动力或方向，工作或学习效率低下。", "love": "感情中缺乏投入，关系变得单调乏味。", "career": "对工作失去热情，技能发展停滞。", "健康": "无法坚持健康计划，缺乏自律。"},
+          "en": {"general": "Lack of motivation or direction. Low work or study efficiency.", "love": "Lack of investment in relationship. Relationship becomes monotonous.", "career": "Lost passion for work. Skill development stagnant.", "health": "Unable to persist with health plan. Lack of self-discipline."}
+        }
+      },
+      "element": "earth"
+    },
+    {
+      "id": "pentacles-9",
+      "name": {"zh": "星币九", "en": "Nine of Pentacles"},
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 9,
+      "image": "pentacles-9.jpg",
+      "keywords": {"zh": ["独立", "奢华", "享受"], "en": ["independence", "luxury", "enjoyment"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "享受努力成果，独立而富足的生活。", "love": "独立的感情状态，享受单身或成熟关系。", "career": "事业成功，财务自由，享受成就。", "健康": "身体健康，享受高质量生活。"},
+          "en": {"general": "Enjoying fruits of labor. Independent and abundant life.", "love": "Independent relationship status. Enjoying singlehood or mature relationship.", "career": "Career success. Financial freedom. Enjoying achievements.", "health": "Physical health. Enjoying high quality of life."}
+        },
+        "reversed": {
+          "zh": {"general": "表面光鲜但内心空虚，或财务依赖他人。", "love": "依赖对方的物质支持，缺乏独立性。", "career": "成功背后有依赖或不为人知的代价。", "健康": "过度追求外在而忽视内在健康。"},
+          "en": {"general": "Glamorous surface but empty inside. Or financially dependent on others.", "love": "Depending on partner's material support. Lacking independence.", "career": "Success has dependencies or unknown costs behind it.", "health": "Over-pursuing external appearance while neglecting internal health."}
+        }
+      },
+      "element": "earth"
+    },
+    {
+      "id": "pentacles-10",
+      "name": {"zh": "星币十", "en": "Ten of Pentacles"},
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 10,
+      "image": "pentacles-10.jpg",
+      "keywords": {"zh": ["传承", "家庭", "财富"], "en": ["legacy", "family", "wealth"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "家庭财富的传承，长期的安全和稳定。", "love": "建立家庭，感情稳定长久，得到家族祝福。", "career": "事业成就传承，为公司或行业留下遗产。", "健康": "家族健康基因良好，或健康习惯代代相传。"},
+          "en": {"general": "Family wealth inheritance. Long-term security and stability.", "love": "Building family. Stable and lasting relationship. Blessed by family.", "career": "Career achievement legacy. Leaving mark for company or industry.", "health": "Good family health genes. Or health habits passed down generations."}
+        },
+        "reversed": {
+          "zh": {"general": "家庭财务问题，或传承中断。缺乏长期规划。", "love": "家庭反对或干涉感情，家族压力。", "career": "缺乏长远规划，只顾眼前利益。", "健康": "家族遗传病问题，需要特别关注。"},
+          "en": {"general": "Family financial issues. Or interrupted inheritance. Lack of long-term planning.", "love": "Family opposition or interference in relationship. Family pressure.", "career": "Lack of long-term planning. Only focusing on short-term gains.", "health": "Family hereditary disease issues. Need special attention."}
+        }
+      },
+      "element": "earth"
+    },
+    {
+      "id": "pentacles-page",
+      "name": {"zh": "星币侍从", "en": "Page of Pentacles"},
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "page",
+      "image": "pentacles-page.jpg",
+      "keywords": {"zh": ["学习", "机会", "务实"], "en": ["learning", "opportunity", "practicality"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "学习新技能或知识，务实的态度面对机会。", "love": "认真对待感情，用实际行为表达爱意。", "career": "学习新技能，抓住财务或职业机会。", "健康": "学习健康知识，开始实践健康计划。"},
+          "en": {"general": "Learning new skills or knowledge. Practical attitude facing opportunities.", "love": "Taking relationship seriously. Expressing love through practical actions.", "career": "Learning new skills. Seizing financial or career opportunities.", "health": "Learning health knowledge. Starting to practice health plan."}
+        },
+        "reversed": {
+          "zh": {"general": "缺乏行动力，机会被浪费。学习效果不佳。", "love": "光说不做，缺乏实际行动表达爱意。", "career": "错失机会，或因缺乏准备而无法把握。", "健康": "健康知识知道但不执行，需要行动。"},
+          "en": {"general": "Lack of action. Opportunities wasted. Poor learning results.", "love": "All talk no action. Lacking practical actions to express love.", "career": "Missing opportunities. Or unable to grasp due to lack of preparation.", "health": "Know health knowledge but don't execute. Need action."}
+        }
+      },
+      "element": "earth"
+    },
+    {
+      "id": "pentacles-knight",
+      "name": {"zh": "星币骑士", "en": "Knight of Pentacles"},
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "knight",
+      "image": "pentacles-knight.jpg",
+      "keywords": {"zh": ["勤奋", "可靠", "责任"], "en": ["diligence", "reliability", "responsibility"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "勤奋而可靠，脚踏实地完成任务。负责任的态度。", "love": "稳定可靠的伴侣，用行动证明爱意。", "career": "努力工作，稳步前进，得到信任和认可。", "健康": "坚持健康计划，有规律的生活方式。"},
+          "en": {"general": "Diligent and reliable. Completing tasks steadily. Responsible attitude.", "love": "Stable and reliable partner. Proving love through actions.", "career": "Working hard. Steady progress. Gaining trust and recognition.", "health": "Persisting with health plan. Regular lifestyle."}
+        },
+        "reversed": {
+          "zh": {"general": "过于固执或缓慢，缺乏灵活性。工作狂倾向。", "love": "过于务实而缺乏浪漫，感情变得单调。", "career": "过于保守，错失机会。或因固执而效率低下。", "健康": "过度工作或固执于某习惯，影响健康。"},
+          "en": {"general": "Too stubborn or slow. Lacking flexibility. Workaholic tendencies.", "love": "Too practical lacking romance. Relationship becomes monotonous.", "career": "Too conservative missing opportunities. Or inefficient due to stubbornness.", "health": "Overworking or stubbornly sticking to habits. Affecting health."}
+        }
+      },
+      "element": "earth"
+    },
+    {
+      "id": "pentacles-queen",
+      "name": {"zh": "星币皇后", "en": "Queen of Pentacles"},
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "queen",
+      "image": "pentacles-queen.jpg",
+      "keywords": {"zh": ["滋养", "务实", "慷慨"], "en": ["nurturing", "practicality", "generosity"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "务实而有爱心，善于创造舒适和丰盛的生活。", "love": "给予实际关怀，创造温馨的家庭环境。", "career": "善于管理资源，创造稳定繁荣的事业。", "健康": "注重身心滋养，保持健康的生活方式。"},
+          "en": {"general": "Practical and loving. Good at creating comfortable and abundant life.", "love": "Giving practical care. Creating warm home environment.", "career": "Good at managing resources. Creating stable and prosperous career.", "health": "Focusing on mind-body nourishment. Maintaining healthy lifestyle."}
+        },
+        "reversed": {
+          "zh": {"general": "过度关注物质，忽视情感需求。或过于依赖。", "love": "用物质表达爱但缺乏情感交流。", "career": "过度控制资源，不愿分享。", "健康": "过度关注身体而忽视心理健康。"},
+          "en": {"general": "Over-focusing on material. Neglecting emotional needs. Or too dependent.", "love": "Expressing love through material things but lacking emotional communication.", "career": "Over-controlling resources. Unwilling to share.", "health": "Over-focusing on body while neglecting mental health."}
+        }
+      },
+      "element": "earth"
+    },
+    {
+      "id": "pentacles-king",
+      "name": {"zh": "星币国王", "en": "King of Pentacles"},
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "king",
+      "image": "pentacles-king.jpg",
+      "keywords": {"zh": ["成功", "稳定", "慷慨"], "en": ["success", "stability", "generosity"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "事业和财务上的成功，稳定而慷慨的领导者。", "love": "成熟稳重的伴侣，提供物质和情感的安全。", "career": "事业巅峰，财务稳定，受人尊敬。", "健康": "身体健康，生活方式稳定健康。"},
+          "en": {"general": "Career and financial success. Stable and generous leader.", "love": "Mature and stable partner. Providing material and emotional security.", "career": "Career peak. Financial stability. Respected by others.", "health": "Physical health. Stable and healthy lifestyle."}
+        },
+        "reversed": {
+          "zh": {"general": "贪婪或吝啬，用金钱控制他人。事业失败风险。", "love": "用金钱控制伴侣，或过于看重物质。", "career": "财务风险或事业失败，过度冒险。", "健康": "过度工作影响健康，忽视身体警告。"},
+          "en": {"general": "Greed or stinginess. Using money to control others. Career failure risk.", "love": "Using money to control partner. Or too focused on material things.", "career": "Financial risk or career failure. Excessive risk-taking.", "health": "Overworking affects health. Ignoring body warnings."}
+        }
+      },
+      "element": "earth"
     }
   ]
 }

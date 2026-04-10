@@ -127,6 +127,21 @@ This project uses 3 agents working in parallel:
 ## Progress Records (进度记录)
 
 ### 2026-04-10
+- **Type**: Data
+- **Scope**: Tarot card data (backend/src/main/resources/data/tarot-cards.json)
+- **Key Changes**:
+  - Expanded tarot card database from 2 to 78 cards (+76 cards)
+  - Added 20 Major Arcana cards (complete 0-21 sequence)
+  - Added 56 Minor Arcana cards across 4 suits:
+    - 14 Wands (fire element)
+    - 14 Cups (water element)
+    - 14 Swords (air element)
+    - 14 Pentacles (earth element)
+  - Each card includes bilingual names, keywords, upright/reversed meanings
+  - All interpretations categorized by question type (general/love/career/health)
+- **Milestone**: Complete tarot deck data ready for divination service
+
+### 2026-04-10
 - **Type**: Feature
 - **Scope**: Full-stack implementation (backend + frontend + QA)
 - **Key Changes**:
