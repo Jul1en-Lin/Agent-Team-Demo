@@ -1,0 +1,44 @@
+{
+  "cards": [
+    {
+      "id": "fool",
+      "name": {"zh": "愚人", "en": "The Fool"},
+      "arcana": "major",
+      "number": 0,
+      "image": "fool.jpg",
+      "keywords": {"zh": ["开端", "自由", "冒险"], "en": ["beginnings", "freedom", "adventure"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "新的开始，充满潜力和可能性。保持开放的心态，勇敢迈出第一步。", "love": "在感情上将迎来新的机遇，保持真诚和开放。", "career": "工作中可能出现意想不到的机会，敢于尝试新事物。", "health": "精力充沛，适合开始新的健康计划。"},
+          "en": {"general": "New beginnings filled with potential. Stay open-minded and take the first step bravely.", "love": "New opportunities in relationships await. Stay genuine and open.", "career": "Unexpected opportunities may arise at work. Dare to try new things.", "health": "Full of energy, suitable for starting new health plans."}
+        },
+        "reversed": {
+          "zh": {"general": "鲁莽行事，缺乏计划。需要更多思考和准备。", "love": "感情中过于冲动，容易做出错误决定。", "career": "工作中冒险过度，建议稳扎稳打。", "health": "容易因冲动而受伤，注意安全。"},
+          "en": {"general": "Acting recklessly without planning. More thought and preparation needed.", "love": "Being too impulsive in relationships, prone to wrong decisions.", "career": "Taking excessive risks at work. Take it steady.", "health": "Prone to injury from impulsiveness. Stay safe."}
+        }
+      },
+      "element": "air",
+      "planet": "uranus"
+    },
+    {
+      "id": "magician",
+      "name": {"zh": "魔术师", "en": "The Magician"},
+      "arcana": "major",
+      "number": 1,
+      "image": "magician.jpg",
+      "keywords": {"zh": ["创造力", "技能", "意志力"], "en": ["creativity", "skill", "willpower"]},
+      "meanings": {
+        "upright": {
+          "zh": {"general": "你拥有实现梦想所需的所有资源和能力。相信自己的力量。", "love": "用智慧和魅力吸引理想伴侣，展现真实的自己。", "career": "才华得到认可，是展示技能的好时机。", "health": "通过意志力和自律改善健康状况。"},
+          "en": {"general": "You have all the resources and abilities needed to realize your dreams. Believe in your power.", "love": "Attract your ideal partner with wisdom and charm. Show your true self.", "career": "Talent is recognized. A good time to showcase your skills.", "health": "Improve health through willpower and self-discipline."}
+        },
+        "reversed": {
+          "zh": {"general": "缺乏自信或被欺骗。需要重新评估自己的能力和动机。", "love": "可能被表面的魅力所迷惑，看清真实的对方。", "career": "技能被低估或滥用，需要重新定位。", "health": "过度自信导致忽视健康问题。"},
+          "en": {"general": "Lack of confidence or being deceived. Reassess your abilities and motives.", "love": "May be charmed by surface appeal. See the real person.", "career": "Skills undervalued or misused. Need to reposition.", "health": "Overconfidence leads to neglecting health issues."}
+        }
+      },
+      "element": "air",
+      "planet": "mercury"
+    }
+  ]
+}
